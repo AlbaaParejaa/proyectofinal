@@ -118,7 +118,7 @@ button , label{
     color: var(--color-primary);
 }
 
-.Home-galery{
+.Home-gallery{
     width: 70%;
 
     display:flex;
@@ -591,7 +591,7 @@ button , label{
     gap: 5rem;
 }
 
-.Branding-h3{
+.Branding-h2{
     font-size: var(--t-h3);
 }
 
@@ -613,6 +613,7 @@ button , label{
 .Branding-img{
     width: 100%;
     min-height: 90vh;
+    margin: 2rem 0 0 0;
 }
 
 
@@ -660,17 +661,9 @@ button , label{
     gap: 5rem;
 }
 
-.Web-h3{
+.Web-h2{
     font-size: var(--t-h3);
 
-}
-
-.Web-projects{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    align-items: center;
-    gap: 5rem;
 }
 
 .Web-project{
@@ -683,6 +676,7 @@ button , label{
 .Web-img{
     width: 100%;
     min-height: 90vh;
+    margin: 2rem 0 0 0;
 }
 
 
@@ -730,16 +724,8 @@ button , label{
     gap: 5rem;
 }
 
-.Editorial-h3{
+.Editorial-h2{
     font-size: var(--t-h3);
-}
-
-.Editorial-projects{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    align-items: center;
-    gap: 5rem;
 }
 
 .Editorial-project{
@@ -752,6 +738,7 @@ button , label{
 .Editorial-img{
     width: 100%;
     min-height: 90vh;
+    margin: 2rem 0 0 0;
 }
 
 /* ARTEFINALIZACIÓN */
@@ -798,7 +785,7 @@ button , label{
     gap: 5rem;
 }
 
-.Artefinalizacion-h3{
+.Artefinalizacion-h2{
     font-size: var(--t-h3);
 }
 
@@ -818,6 +805,7 @@ button , label{
 .Artefinalizacion-img{
     width: 100%;
     min-height: 90vh;
+    margin: 2rem 0 0 0;
 
     background-color:rgba(214, 213, 213,50%);
 }
