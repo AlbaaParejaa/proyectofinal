@@ -106,7 +106,7 @@ button , label{
     width: 100%;
 
     color: var(--background-light);
-    font-size: var(--t-menu);
+    font-size: var(--t-h2);
     font-family: var(--font-primary);
 
     display: flex;
@@ -130,6 +130,7 @@ button , label{
 
 .Home-img-transparent{
     width: 20vw;
+    min-height: 20vw;
 
     background-color:rgba(214, 213, 213,50%);
 
@@ -141,6 +142,7 @@ button , label{
 
 .Home-img-file{
     width: 18vw;
+    min-height: 18vw;
 
     background-color:rgba(214, 213, 213,50%);
     
@@ -152,6 +154,7 @@ button , label{
 
 .Home-img-photo{
     width: 8vw;
+    min-height: 8vw;
 
     background-color:rgba(214, 213, 213,50%);
 
@@ -164,6 +167,7 @@ button , label{
 
 .Home-img-paper{
     width: 12vw;
+    min-height: 12vw;
 
     background-color:rgba(214, 213, 213,50%);
     
@@ -176,7 +180,7 @@ button , label{
 
 .Home-main{
     width: 100%;
-    min-height: 100vh;
+    min-height: 70vh;
     padding: 100px;
 
     background-color: var(--background-light);
@@ -236,7 +240,8 @@ button , label{
 }
 
 .Aboutme-photo{
-    width: 17vw;
+    width: 14vw;
+    min-height: 17vw;
 
     background-color:rgba(214, 213, 213,50%);
 }
@@ -291,16 +296,22 @@ button , label{
     flex-flow: column nowrap;
     justify-content: center;
     align-items: start;
+    gap: 2rem;
 }
 
 .Footer-h3{
-    font-size: var(--t-text);
+    font-size: var(--t-h2);
     line-height:1.5;
     text-transform: uppercase;
 }
 
 .Footer-p{
+    font-size: var(--t-text);
     line-height:1.2;
+}
+
+.Footer-link-media{
+    font-size: var(--t-text);
 }
 
 .Footer-link-media:hover{
@@ -339,7 +350,7 @@ button , label{
 
 .About-main{
     width: 100%;
-    min-height: 160vh;
+    min-height: 90vh;
     padding: 100px;
 
     background-color: var(--background-light);
@@ -373,7 +384,7 @@ button , label{
 }
 
 .About-career{
-    width: 25%;
+    width: 22%;
 
     position:relative;
     z-index: 1;
@@ -386,8 +397,8 @@ button , label{
 }
 
 .About-paper{
-    width: 35vw;
-    min-height: 125vh;
+    width: 27vw;
+    min-height: 80vh;
     padding: 50px;
 
     background-color:rgba(214, 213, 213,85%);
@@ -398,8 +409,8 @@ button , label{
     gap: 5rem;
     
     position:absolute; 
-    top: 10vh;
-    right: 9vw;
+    top: -8vh;
+    right: 19vw;
     transform: rotate(5deg);
     z-index: 2;
 }
@@ -456,7 +467,6 @@ button , label{
 
 .Education-div{
     width: 100%;
-    min-height: 100vh;
 
     color: var(--p);
     font-size: var(--t-p-s);
@@ -475,15 +485,15 @@ button , label{
     gap: 2rem; 
 }
 
-.Edication-title{
+.Education-title{
     color: var(--background-light);
-    font-size: var(--t-h3);
+    font-size: var(--t-h2);
     font-family: var(--font-primary);
     text-transform: uppercase;
 }
 
 .Education-columns{
-    min-height: 100vh;
+    min-height: 60vh;
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -496,7 +506,7 @@ button , label{
 
 .Education-file{
     width: 15vw;
-    min-height: 50vh;
+    min-height: 40vh;
 
     background-color:rgba(214, 213, 213,50%);
 
@@ -529,6 +539,7 @@ button , label{
 .Education-name{
     line-height:4;
     text-transform: uppercase;
+    font-size: var(--t-h3);
 }
 .Education-school{
     line-height:1.2;
@@ -600,19 +611,18 @@ button , label{
     grid-template-columns: repeat(3, 1fr);
     justify-content: center;
     align-items: center;
-    gap: 5rem;
 }
 
 .Branding-project{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
 
     background-color:rgba(214, 213, 213,50%);
 }
 
 .Branding-img{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
     margin: 2rem 0 0 0;
 }
 
@@ -668,14 +678,14 @@ button , label{
 
 .Web-project{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
 
     background-color:rgba(214, 213, 213,50%);
 }
 
 .Web-img{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
     margin: 2rem 0 0 0;
 }
 
@@ -730,14 +740,14 @@ button , label{
 
 .Editorial-project{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
 
     background-color:rgba(214, 213, 213,50%);
 }
 
 .Editorial-img{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
     margin: 2rem 0 0 0;
 }
 
@@ -799,12 +809,12 @@ button , label{
 
 .Artefinalizacion-project{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
 }
 
 .Artefinalizacion-img{
     width: 100%;
-    min-height: 90vh;
+    min-height: 60vh;
     margin: 2rem 0 0 0;
 
     background-color:rgba(214, 213, 213,50%);
