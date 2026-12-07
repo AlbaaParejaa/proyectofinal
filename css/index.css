@@ -128,7 +128,7 @@ button , label{
     position: relative;
 }
 
-.Home-img-transparent{
+.Home-imgTransparent{
     width: 20vw;
     min-height: 20vw;
 
@@ -140,7 +140,7 @@ button , label{
     z-index: 4;
 }
 
-.Home-img-file{
+.Home-imgFile{
     width: 18vw;
     min-height: 18vw;
 
@@ -152,7 +152,7 @@ button , label{
     z-index: 3;
 }
 
-.Home-img-photo{
+.Home-imgPhoto{
     width: 8vw;
     min-height: 8vw;
 
@@ -165,7 +165,7 @@ button , label{
     z-index: 1;
 }
 
-.Home-img-paper{
+.Home-imgPaper{
     width: 12vw;
     min-height: 12vw;
 
@@ -202,8 +202,6 @@ button , label{
 }
 
 .Intro-h1{
-    width: 70%;
-
     color: var(--p);
     font-size: var(--t-h2);
     font-family: var(--font-primary);
@@ -239,20 +237,31 @@ button , label{
     line-height:1.2;
 }
 
+.Aboutme-info{
+    width: 45%;
+    margin: 0 0 0 20px;
+
+    color: var(--p);
+    font-family: var(--font-primary);
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+
+.Aboutme-title{
+    font-size: var(--t-text);
+}
+
+.Aboutme-ul{
+    font-size: var(--t-p-s);
+}
+
 .Aboutme-photo{
     width: 14vw;
     min-height: 17vw;
 
     background-color:rgba(214, 213, 213,50%);
-}
-
-.Aboutme-ul{
-    width: 40%;
-    margin: 0 0 0 20px;
-
-    color: var(--p);
-    font-size: var(--t-p-s);
-    font-family: var(--font-primary);
 }
 
 /* FOOTER */
@@ -310,11 +319,11 @@ button , label{
     line-height:1.2;
 }
 
-.Footer-link-media{
+.Footer-linkMedia{
     font-size: var(--t-text);
 }
 
-.Footer-link-media:hover{
+.Footer-linkMedia:hover{
     color: var(--background-dark);
 }
 
@@ -348,17 +357,12 @@ button , label{
     align-items: center;
 }
 
-.About-main{
+.About-content{
     width: 100%;
     min-height: 90vh;
     padding: 100px;
 
     background-color: var(--background-light);
-}
-
-.About-content{
-    width: 100%;
-
     color: var(--p);
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
@@ -437,7 +441,7 @@ button , label{
     width: 35%;
 }
 
-.About-wake-description{
+.About-wakeDescription{
     width: 65%;
 
     display: flex;
@@ -453,11 +457,11 @@ button , label{
     gap: 5rem;
 }
 
-.About-artemisa-work{
+.About-artemisaWork{
     width: 35%;
 }
 
-.About-artemisa-description{
+.About-artemisaDescription{
     width: 65%;
 
     display: flex;
@@ -532,7 +536,7 @@ button , label{
     gap: 10rem;
 }
 
-.Education-section-black{
+.Education-sectionBlack{
     color: var(--background-light);
 }
 
@@ -554,7 +558,7 @@ button , label{
     align-items: center;
     gap: 10rem;
 }
-.Education-description-black{
+.Education-descriptionBlack{
     color: var(--background-light);
 }
 
