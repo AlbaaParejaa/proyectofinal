@@ -144,8 +144,6 @@ button , label{
     align-items: end;
 
     position: relative;
-
-    transition: font-size 1s ease;
 }
 
 .Home-imgTransparent{
@@ -267,6 +265,11 @@ button , label{
 }
 }
 
+.Home-main{
+    display: flex;
+    flex-flow: column nowrap;
+    gap:5rem;
+}
 .Intro-div{
     width: 100%;
 
@@ -305,7 +308,7 @@ button , label{
 }
 
 .Aboutme-file{
-    width: 50%;
+    width: 75%;
     
     display: flex;
     flex-flow: row nowrap;
@@ -315,7 +318,7 @@ button , label{
 }
 
 .Aboutme-info{
-    width: 45%;
+    width: 70%;
     margin: 0 0 0 20px;
 
     color: var(--p);
@@ -335,12 +338,81 @@ button , label{
 }
 
 .Aboutme-photo{
-    width: 14vw;
+    width: 25%;
     min-height: 17vw;
 
     background-color:rgba(214, 213, 213,50%);
 }
 
+/* RESPONSIVE HOME MAIN */
+
+@media(max-width: 1487px) {
+    .Aboutme-file{
+        width: 80%;
+    }
+    .Aboutme-info{
+        width: 70%;
+    }
+}
+
+@media(max-width: 768px) {
+
+    .Aboutme-div{
+        display: flex;
+        flex-flow: column-reverse;
+        align-items: start;
+        gap: 2rem;
+    }
+    .Aboutme-file{
+        width: 100%;
+    }
+    .Aboutme-info{
+        width: 70%;
+    }
+    .Aboutme-photo {
+        width: 25%;
+        min-height: 25vw;
+    }
+    .Aboutme-div .Button {
+        margin-left: auto;
+    }
+}
+
+@media(max-width: 375px) {
+    .Intro-div{
+        gap:2rem;
+    }
+    .Intro-h1{
+        width: 75%;
+        line-height:1.2;
+    }
+
+    .Intro-p{
+        width: 75%;
+    }
+    .Aboutme-div{
+        flex-flow: column nowrap;
+    }
+    .Aboutme-file {
+        width: 100%;
+        flex-flow: column nowrap;
+        align-items: start;
+        gap: 2rem;
+    }
+
+    .Aboutme-photo {
+        width: 50%;
+        min-height: 60vw;
+    }
+
+    .Aboutme-info {
+        width: 100%;
+        margin:0;
+    }
+    .Aboutme-div .Button {
+        margin-left: 0;
+    }
+}
 
 /* FOOTER */
 .Main-footer{
@@ -422,6 +494,8 @@ button , label{
 
 /* RESPONSIVE FOOTER */
 
+/* no se como poner el logo para que no se haga chico hasta 1487 */
+
 @media(max-width: 1487px) {
 
 .Footer-a {
@@ -442,13 +516,15 @@ button , label{
 
 @media(max-width: 375px) {
 
-    .Footer-legal {
-        width: 100%;
+.Footer-legal {
+    width: 100%;
+    min-height: 15vw;
         
-        display: flex;
-        flex-flow: column nowrap;
-
-    }
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: start;
+}
 }
 
 /* SOBRE MÍ */
