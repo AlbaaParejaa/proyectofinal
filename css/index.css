@@ -543,7 +543,7 @@ button , label{
 
 .About-content{
     width: 100%;
-    min-height: 90vh;
+    min-height: 100vh;
     padding: var(--p-pd);
 
     background-color: var(--background-light);
@@ -585,7 +585,7 @@ button , label{
 }
 
 .About-paper{
-    width: 27vw;
+    width: 700px;
     min-height: 80vh;
     padding: 50px;
 
@@ -597,8 +597,8 @@ button , label{
     gap: 5rem;
     
     position:absolute; 
-    top: -8vh;
-    right: 19vw;
+    top: -15vh;
+    right: 5vw;
     transform: rotate(5deg);
     z-index: 2;
 }
@@ -621,7 +621,7 @@ button , label{
     gap: 5rem;
 }
 
-.About-wake-work{
+.About-wakeWork{
     width: 35%;
 }
 
@@ -651,6 +651,98 @@ button , label{
     display: flex;
     flex-flow: column nowrap;
     gap: 2rem;
+}
+
+/* RESPONSIVE SOBRE MI */
+@media(max-width:1487px) {
+    
+    .About-content {
+        padding-top: 30px;
+        
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 5rem;
+    }
+    .About-intro {
+        width: 80%;
+        margin: 0;
+    }
+
+    .About-career {
+        width: 100%;
+        min-height: 100vh;
+    }
+    .About-background{
+        display: none;
+    }
+
+    .About-paper {
+        width: 700px;
+        max-width: 100%;
+        top: 0;
+        right: 0;
+    }
+}
+
+@media(max-width:768px) {
+    .About-intro{
+        gap:3rem;
+    }
+    .About-jobs{
+        gap:3rem;
+    }
+    .About-wakeWork{
+        width: 100%;
+    }
+    .About-wake{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 2rem;
+    }
+    .About-wakeDescription{
+        width: 100%;
+    }
+    .About-artemisaWork{
+        width: 100%;
+    }
+    .About-artemisa{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 2rem;
+    }
+    .About-artemisaDescription{
+        width: 100%;
+    }
+}
+
+@media(max-width:375px) {
+    .About-intro {
+        width: 100%;
+        margin: 0;
+    }
+    .About-paper {
+        width: 100%;
+        max-width: 100%;
+        transform: rotate(0deg);
+    }
+    .About-wake{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 2rem;
+    }
+    .About-wakeDescription{
+        width: 100%;
+    }
+    .About-artemisa{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 2rem;
+    }
+    .About-artemisaDescription{
+        width: 100%;
+    }
+
+    
 }
 
 .Education-div{
