@@ -751,92 +751,176 @@ button , label{
 /* RESPONSIVE SOBRE MI */
 @media(max-width:1487px) {
     
-    .About-content {   
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 5rem;
-    }
-    .About-intro {
-        width: 80%;
-        margin: 0;
-    }
+.About-content {   
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+.About-intro {
+    width: 80%;
+    margin: 0;
+}
 
-    .About-career {
-        width: 100%;
-        min-height: 100vh;
-    }
-    .About-background{
-        display: none;
-    }
+.About-career {
+    width: 100%;
+    min-height: 100vh;
+}
+.About-background{
+    display: none;
+}
 
-    .About-paper {
-        width: 700px;
-        max-width: 100%;
-        top: 0;
-        right: 0;
-    }
-
+.About-paper {
+    width: 700px;
+    max-width: 100%;
+    top: 0;
+    right: 0;
+}
 }
 
 @media(max-width:768px) {
-    .About-intro{
-        gap:3rem;
-    }
-    .About-jobs{
-        gap:3rem;
-    }
-    .About-wakeWork{
-        width: 100%;
-    }
-    .About-wake{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 2rem;
-    }
-    .About-wakeDescription{
-        width: 100%;
-    }
-    .About-artemisaWork{
-        width: 100%;
-    }
-    .About-artemisa{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 2rem;
-    }
-    .About-artemisaDescription{
-        width: 100%;
-    }
+.About-intro{
+    gap:3rem;
+}
+.About-jobs{
+    gap:3rem;
+}
+.About-wakeWork{
+    width: 100%;
+}
+.About-wake{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-wakeDescription{
+    width: 100%;
+}
+.About-artemisaWork{
+    width: 100%;
+}
+.About-artemisa{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-artemisaDescription{
+    width: 100%;
+}
+.Education-container {
+    background: linear-gradient(0deg,rgba(235, 233, 225, 1) 0%, rgba(235, 233, 225, 1) 20%, rgba(195, 213, 227, 1) 20%, rgba(195, 213, 227, 1) 40%, rgba(34, 34, 34, 1) 40%, rgba(34, 34, 34, 1) 100%);      
+}
+
+.Education-columns {
+    min-height: 60vh;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto
+}
+
+.Education-photo {
+    grid-column: 1 / 3;
+    min-height: 300px;
+    position: relative;
+}
+
+.Education-file {
+    width: 288px;
+    min-height: 250px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.Education-polaroid {
+    width: 192px;
+    min-height: 200px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.Education-study{
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5rem;
+}
+.Education-info {
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5rem;
+}
+
+.Education-name {
+    width: 100%;
+}
 }
 
 @media(max-width:375px) {
-    .About-intro {
-        width: 100%;
-        margin: 0;
-    }
-    .About-paper {
-        width: 100%;
-        max-width: 100%;
-        transform: rotate(0deg);
-    }
-    .About-wake{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 2rem;
-    }
-    .About-wakeDescription{
-        width: 100%;
-    }
-    .About-artemisa{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 2rem;
-    }
-    .About-artemisaDescription{
-        width: 100%;
-    }   
+.About-intro {
+    width: 100%;
+    margin: 0;
+}
+.About-paper {
+    width: 100%;
+    max-width: 100%;
+    position:relative;
+    transform: rotate(0deg);
+}
+.About-wake{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-wakeDescription{
+    width: 100%;
+}
+.About-artemisa{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-artemisaDescription{
+    width: 100%;
+}   
+
+/* Estoy un poco perdonda con este responsive, le he pedido ayuda a la IA y me ha dicho este opción no se si puedo usarla o me recomiendas hacerlo de otra manera */
+
+/* no encuentro solucion para que encaje el texto con el fondo */
+
+.Education-columns {
+    grid-template-columns: 1fr;
+    min-height: 110vh;
 }
 
+.Education-study {
+    display: contents;
+}
+
+.Education-info {
+    display: contents;
+}
+
+.Education-sectionBlack {
+    grid-row: 2;
+}
+
+.Education-descriptionBlack {
+    grid-row: 3;
+}
+
+.Education-sectionBlue {
+    grid-row: 4;
+}
+
+.Education-descriptionBlue {
+    grid-row: 5;
+}
+
+.Education-sectionLight {
+    grid-row: 6;
+}
+
+.Education-descriptionLight {
+    grid-row: 7;
+}
+}
 
 
 /* BRANDING */
