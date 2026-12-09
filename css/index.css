@@ -952,7 +952,7 @@ button , label{
 
     display: flex;
     flex-flow: column nowrap;
-    gap:2rem;
+    gap:5rem;
 }
 
 .Branding-title{
@@ -979,17 +979,88 @@ button , label{
 }
 
 .Branding-project{
-    width: 100%;
-    min-height: 60vh;
+
 
     background-color:rgba(214, 213, 213,50%);
 }
 
 .Branding-img{
-    width: 100%;
-    min-height: 60vh;
+
     margin: 2rem 0 0 0;
 }
+
+.Branding-content{
+    padding: var(--p-pd);
+    background-color: black;
+
+    color: var(--background-light);
+    font-family: var(--font-primary);
+    font-size: var(--t-text);
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 5rem;
+
+}
+.Branding-info{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 8rem;
+}
+.Branding-infoTitle{
+    width: 50%;
+
+    font-size: var(--t-h2);
+    text-transform: uppercase;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+}
+
+.Branding-p{
+    width: 50%;
+
+    font-size: var(--t-p-s);
+
+}
+.Branding-details{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.Branding-details{
+    font-weight: 600;
+    font-size: var(--t-p-s);
+}
+.Branding-description{
+    font-weight: normal;
+}
+.Branding-images{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap:5rem;
+}
+.Branding-pagesCdl{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: end;
+
+    font-size: var(--t-p-s);
+}
+.Page-p{
+    width: 40%;
+}
+
+
 
 
 /* DISEÑO WEB */
