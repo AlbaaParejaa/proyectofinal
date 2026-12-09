@@ -1076,6 +1076,23 @@ button , label{
 .Page-p{
     width: 40%;
 }
+@media(max-width:768px) {
+    .Branding-header{
+        padding: 50px 50px 0 50px;
+    }
+
+    .Branding-title{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 3rem;
+    }
+}
+
+@media(max-width:768px) {
+    .Branding-header{
+        padding: 25px 25px 0 25px;
+    }
+}
 
 
 
@@ -1142,6 +1159,24 @@ button , label{
     margin: 2rem 0 0 0;
 }
 
+@media(max-width:768px) {
+    .Web-header{
+        padding: 50px 50px 0 50px;
+    }
+
+    .Web-title{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 3rem;
+    }
+}
+
+@media(max-width:768px) {
+    .Web-header{
+        padding: 25px 25px 0 25px;
+    }
+}
+
 
 /* DISEÑO EDITORIAL */
 .Editorial-header{
@@ -1202,6 +1237,24 @@ button , label{
     width: 100%;
     min-height: 60vh;
     margin: 2rem 0 0 0;
+}
+
+@media(max-width:768px) {
+    .Editorial-header{
+        padding: 50px 50px 0 50px;
+    }
+
+    .Editorial-title{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 3rem;
+    }
+}
+
+@media(max-width:768px) {
+    .Editorial-header{
+        padding: 25px 25px 0 25px;
+    }
 }
 
 /* ARTEFINALIZACIÓN */
@@ -1273,3 +1326,20 @@ button , label{
     background-color:rgba(214, 213, 213,50%);
 }
 
+@media(max-width:768px) {
+    .Artefinalizacion-header{
+        padding: 50px 50px 0 50px;
+    }
+
+    .Artefinalizacion-title{
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 3rem;
+    }
+}
+
+@media(max-width:768px) {
+    .Artefinalizacion-header{
+        padding: 25px 25px 0 25px;
+    }
+}
