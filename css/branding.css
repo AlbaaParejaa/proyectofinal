@@ -156,21 +156,19 @@ button , label{
 .Branding-projectImage{
     width: 100%;
     margin: 2rem 0 0 0;
-    
+    overflow: hidden;
+}
+
+.Branding-projectImg{
+    width: 100%;
     display: block;
-    position: relative;
 
-    transition: filter 0.3s ease;
+    transition: transform 0.4s ease;
 }
 
-.Branding-projectImage:hover{
-    background-color: var(--background-dark);
-    opacity: 0.7;
-}
-
-.Branding-img:hover{
-    background-color:var(--background-dark);
-    opacity: 0.7;
+.Branding-projectImage:hover .Branding-projectImg{
+    transform: scale(1.08);
+    filter: brightness(0.7);
 }
 
 .Branding-content{
