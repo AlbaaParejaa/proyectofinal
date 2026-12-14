@@ -1154,12 +1154,12 @@ button , label{
     gap: 5rem;
 }
 
-.Web-h2{
+.Web-projectTitle{
     font-size: var(--t-h3);
 
 }
 
-.Web-project{
+.Web-projectImage{
     width: 100%;
     min-height: 60vh;
     margin: 2rem 0 0 0;
@@ -1230,11 +1230,11 @@ button , label{
     gap: 5rem;
 }
 
-.Editorial-h2{
+.Editorial-projectTitle{
     font-size: var(--t-h3);
 }
 
-.Editorial-project{
+.Editorial-projectImage{
     width: 100%;
     min-height: 60vh;
     margin: 2rem 0 0 0;
@@ -1304,19 +1304,11 @@ button , label{
     gap: 5rem;
 }
 
-.Artefinalizacion-h2{
+.Artefinalizacion-projectTitle{
     font-size: var(--t-h3);
 }
 
-.Artefinalizacion-projects{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    align-items: center;
-    gap: 5rem;
-}
-
-.Artefinalizacion-project{
+.Artefinalizacion-projectImage{
     width: 100%;
     min-height: 60vh;
     margin: 2rem 0 0 0;
