@@ -11,3 +11,4 @@ brandingProject.forEach ((_ , i) => {
         brandingContent.classList.toggle (`isVisible`)
     })
 })
+
