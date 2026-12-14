@@ -10,9 +10,9 @@ brandingProject.forEach ((_ , i) => {
     brandingProject[i].addEventListener (`click` , (e)=>{
 
         brandingContent.forEach((_,j)=>{
-            brandingContent[j].classList.remove(`isActive`)
+            brandingContent[j].classList.remove(`isVisible`)
         })
-        brandingContent [i].classList.add (`isActive`)
+        brandingContent [i].classList.add (`isVisible`)
     })
 })
 

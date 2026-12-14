@@ -186,7 +186,7 @@ button , label{
 
     display: none;
 }
-.Branding-content.isActive{
+.Branding-content.isVisible{
     display: flex;
 }
 
