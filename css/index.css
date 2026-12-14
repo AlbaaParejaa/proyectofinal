@@ -1027,9 +1027,7 @@ button , label{
 
     display: none;
 }
-/* No se si esto está bien, es que se me quitaba el gap sin flex */
-.Branding-content.isVisible{
-    display: block;
+.Branding-content.isActive{
     display: flex;
 }
 
@@ -1089,25 +1087,66 @@ button , label{
 .Branding-cdlBookmarkDescription{
     width: 40%;
 }
-@media(max-width:768px) {
-    .Branding-header{
-        padding: 50px 50px 0 50px;
-    }
+@media(max-width: 1817px) {
+.Branding-cdlBookmark{
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 5rem;
+}
 
-    .Branding-title{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 3rem;
-    }
+.Branding-cdlBookmarkDescription{
+    width: 85%;
+}
+}
+
+@media(max-width:1024px) {
+.Branding-info{
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+.Branding-infoTitle{
+    width: 100%;
+}
+
+.Branding-infoDescription{
+    width: 100%;
+}
+
+}
+@media(max-width:768px) {
+.Branding-header{
+    padding: 50px 50px 0 50px;
+}
+.Branding-content{
+    gap: 3rem;
+}
+.Branding-images{
+    gap:3rem;
+}
+
+.Branding-title{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 3rem;
+}
 }
 
 @media(max-width:375px) {
-    .Branding-header{
-        padding: 25px 25px 0 25px;
-    }
+.Branding-header{
+    padding: 25px 25px 0 25px;
 }
-
-
+.Branding-content{
+    gap: 2rem;
+}
+.Branding-images{
+    gap:2rem;
+}
+.Branding-details{
+    flex-flow: column nowrap;
+    align-items: start;
+    gap:2rem;
+}
+}
 
 
 /* DISEÑO WEB */

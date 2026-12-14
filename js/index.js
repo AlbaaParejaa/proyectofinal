@@ -1,14 +1,18 @@
-
+'use strict'
 
 const brandingProject = document.querySelectorAll (`.Branding-project`)
-const brandingContent = document.querySelector (`.Branding-content`)
+const brandingContent = document.querySelectorAll (`.Branding-content`)
 
 console.log (brandingProject)
 console.log (brandingContent)
 
 brandingProject.forEach ((_ , i) => {
     brandingProject[i].addEventListener (`click` , (e)=>{
-        brandingContent.classList.toggle (`isVisible`)
+
+        brandingContent.forEach((_,j)=>{
+            brandingContent[j].classList.remove(`isActive`)
+        })
+        brandingContent [i].classList.add (`isActive`)
     })
 })
 
