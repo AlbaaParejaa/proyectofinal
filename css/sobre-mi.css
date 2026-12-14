@@ -1,0 +1,502 @@
+:root{
+    scroll-behavior: smooth;
+    font-size:100%;
+
+    /* COLORES */
+    --color-primary:#c3d5e3;
+    --background-light:#EBE9E1;
+    --background-dark:#222222;
+    --p:#5A5A5A;
+
+    /* TIPOGRAFÍA */
+    --font-primary: 'DM Sans', sans-serif;
+
+    /* TIPOGRAFÍA FLUIDA */
+    --t-menu:clamp(18px, 2vw, 36px);
+    --t-text:clamp(18px, 2.5vw, 35px);
+    --t-p-s:clamp(14px, 1.5vw, 20px);
+    --t-h1:clamp(40px, 8vw, 120px);
+    --t-h2:clamp(24px, 3.5vw, 45px);
+    --t-h3:clamp(20px, 2.5vw, 30px);
+   
+    /* PADDING */
+    --p-pd: 100px;
+}
+
+@media(max-width: 768px){
+    :root{
+        --p-pd: 50px;
+    }
+}
+@media(max-width: 375px){
+    :root{
+        --p-pd: 25px;
+    }
+}
+
+@media(max-width: 1749px) {
+    :root {
+        --t-h1: clamp(40px, 7vw, 100px);
+    }
+}
+
+
+/* BOTÓN */
+.Button{
+    padding: 0.8rem 2.5rem;
+
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    color: var(--background-dark);
+    font-size: var(--t-p-s);
+    font-family: var(--font-primary);
+}
+
+.Button:hover{
+    background-color: var(--background-light);
+    border: 1px solid var(--p);
+    color: var(--p);
+}
+
+*{
+    margin:0;
+    padding:0;
+    border: 0;
+    box-sizing: border-box;
+}
+li{
+    list-style: none;
+}
+a{
+    display: block;
+    color:inherit;
+    text-decoration: none;
+}
+p a{
+    display: inline;
+}
+h1 , h2 , h3 , h4 , h5 , h6 , strong , em , mark, pre, code{
+    font:inherit;
+}
+mark{
+    background-color:transparent;
+}
+picture , img, video , iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: initial;
+}
+svg{
+    display: block;
+    width: initial;
+    height: initial;
+    fill: currentColor;
+}
+
+form , input , select , option , textarea , label , fieldset , legend , button{
+    display: block;
+    font:inherit;
+    background-color: initial;
+}
+fieldset {
+    border : none ;
+}
+button , label{
+    cursor: pointer;
+}
+
+.About-header{
+    width: 100%;
+    min-height: 10vh;
+    padding: var(--p-pd);
+
+    background-color: var(--background-light);
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+}
+
+.About-content{
+    width: 100%;
+    min-height: 100vh;
+    padding: var(--p-pd);
+
+    background-color: var(--background-light);
+    color: var(--p);
+    font-size: var(--t-p-s);
+    font-family: var(--font-primary);
+    line-height:1.2;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.About-intro{
+    width: 40%;
+    margin: 0 20px 0 0;
+
+    color: var(--p);
+    font-size: var(--t-text);
+    font-family: var(--font-primary);  
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+
+.About-career{
+    width: 22%;
+
+    position:relative;
+    z-index: 1;
+}
+
+.About-background{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+
+.About-paper{
+    width: 700px;
+    min-height: 80vh;
+    padding: 50px;
+
+    background-color:rgba(214, 213, 213,85%);
+    
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 5rem;
+    
+    position:absolute; 
+    top: -15vh;
+    right: 5vw;
+    transform: rotate(5deg);
+    z-index: 2;
+}
+
+.About-title{
+    font-size: var(--t-h2);
+}
+
+.About-jobs{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+
+.About-wake{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 5rem;
+}
+
+.About-wakeWork{
+    width: 35%;
+}
+
+.About-wakeDescription{
+    width: 65%;
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+
+.About-artemisa{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 5rem;
+}
+
+.About-artemisaWork{
+    width: 35%;
+}
+
+.About-artemisaDescription{
+    width: 65%;
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+
+.About-education{
+    width: 100%;
+
+    color: var(--p);
+    font-size: var(--t-p-s);
+    font-family: var(--font-primary);
+}
+
+.About-educationContainer{
+    width: 100%;  
+    padding: var(--p-pd);
+
+    background: linear-gradient(0deg, rgba(235, 233, 225, 1) 0%, rgba(235, 233, 225, 1) 30%, rgba(195, 213, 227, 1) 30%, rgba(195, 213, 227, 1) 60%, rgba(34, 34, 34, 1) 60%, rgba(34, 34, 34, 1) 100%); 
+
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: end;
+    gap: 2rem; 
+}
+
+.About-educationTitle{
+    color: var(--background-light);
+    font-size: var(--t-h2);
+    font-family: var(--font-primary);
+    text-transform: uppercase;
+}
+
+.About-educationColumns{
+    min-height: 60vh;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.About-educationPhoto{
+    position:relative
+}
+
+.About-educationFile{
+    width: 288px;
+    min-height: 40%;
+
+    background-color:rgba(214, 213, 213,50%);
+
+    position:absolute;
+    z-index: 1;
+}
+
+.About-educationPolaroid{
+    width: 192px;
+    min-height: 30%;
+
+    background-color:rgba(214, 213, 213,50%);
+    
+    position:absolute;
+    z-index: 0;
+}
+
+.About-educationStudy{
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    justify-content: start;
+    align-items: center;
+    gap: 10rem;
+}
+
+.About-educationSectionBlack{
+    color: var(--background-light);
+}
+
+.About-educationName{
+    width: 70%;
+    line-height:1.5;
+    text-transform: uppercase;
+    font-size: var(--t-h3);
+}
+
+.About-educationSchool{
+    line-height:1.2;
+}
+
+.About-educationInfo{
+    line-height:1.2;
+
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    justify-content: start;
+    align-items: center;
+    gap: 10rem;
+}
+.About-educationDescriptionBlack{
+    color: var(--background-light);
+}
+
+/* RESPONSIVE SOBRE MI */
+@media(max-width:1487px) {
+    
+.About-content {   
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+.About-intro {
+    width: 80%;
+    margin: 0;
+}
+
+.About-career {
+    width: 100%;
+    min-height: 100vh;
+}
+.About-background{
+    display: none;
+}
+
+.About-paper {
+    width: 700px;
+    max-width: 100%;
+    top: 0;
+    right: 0;
+}
+}
+
+@media(max-width:768px) {
+.About-intro{
+    gap:3rem;
+}
+.About-jobs{
+    gap:3rem;
+}
+.About-wakeWork{
+    width: 100%;
+}
+.About-wake{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-wakeDescription{
+    width: 100%;
+}
+.About-artemisaWork{
+    width: 100%;
+}
+.About-artemisa{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-artemisaDescription{
+    width: 100%;
+}
+.About-educationContainer {
+    background: linear-gradient(0deg,rgba(235, 233, 225, 1) 0%, rgba(235, 233, 225, 1) 20%, rgba(195, 213, 227, 1) 20%, rgba(195, 213, 227, 1) 40%, rgba(34, 34, 34, 1) 40%, rgba(34, 34, 34, 1) 100%);      
+}
+
+.About-educationColumns{
+    min-height: 60vh;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto
+}
+
+.About-educationPhoto {
+    grid-column: 1 / 3;
+    min-height: 300px;
+    position: relative;
+}
+
+.About-educationFile {
+    width: 288px;
+    min-height: 250px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.About-educationPolaroid{
+    width: 192px;
+    min-height: 200px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.About-educationStudy{
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5rem;
+}
+.About-educationInfo {
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5rem;
+}
+
+.About-educationName {
+    width: 100%;
+}
+}
+
+@media(max-width:375px) {
+.About-intro {
+    width: 100%;
+    margin: 0;
+}
+.About-paper {
+    width: 100%;
+    max-width: 100%;
+    position:relative;
+    transform: rotate(0deg);
+}
+.About-wake{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-wakeDescription{
+    width: 100%;
+}
+.About-artemisa{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+.About-artemisaDescription{
+    width: 100%;
+}   
+
+/* Estoy un poco perdonda con este responsive, le he pedido ayuda a la IA y me ha dicho este opción no se si puedo usarla o me recomiendas hacerlo de otra manera */
+
+/* no encuentro solucion para que encaje el texto con el fondo */
+
+.About-educationColumns {
+    grid-template-columns: 1fr;
+    min-height: 110vh;
+}
+
+.About-educationStudy {
+    display: contents;
+}
+
+.About-educationInfo {
+    display: contents;
+}
+
+.About-educationSectionBlack {
+    grid-row: 2;
+}
+
+.About-educationDescriptionBlack {
+    grid-row: 3;
+}
+
+.About-educationSectionBlue {
+    grid-row: 4;
+}
+
+.About-educationDescriptionBlue {
+    grid-row: 5;
+}
+
+.About-educationSectionLight {
+    grid-row: 6;
+}
+
+.About-educationDescriptionLight {
+    grid-row: 7;
+}
+}
+
