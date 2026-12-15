@@ -282,11 +282,22 @@ button , label{
 .Branding-images{
     gap:3rem;
 }
-
+.Branding-main{
+    overflow-x: auto;
+    overflow-y:hidden;
+    scroll-snap-type: x mandatory;
+}
 .Branding-title{
-    display: flex;
-    flex-flow: column nowrap;
-    gap: 3rem;
+    width: 300%;
+
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr) ;
+    gap: 2.2rem;
+
+    position: relative;
+}
+.Branding-project{
+    scroll-snap-align: center;
 }
 }
 
@@ -299,6 +310,9 @@ button , label{
 }
 .Branding-images{
     gap:2rem;
+}
+.Branding-title{
+    gap: 1.2rem;
 }
 .Branding-details{
     flex-flow: column nowrap;
