@@ -270,7 +270,19 @@ button , label{
 .Branding-infoDescription{
     width: 100%;
 }
+.Branding-main{
+    overflow-x: auto;
+    overflow-y:hidden;
+    scroll-snap-type: x mandatory;
+}
+.Branding-title{
+    width: 300%;
 
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr) ;
+
+    position: relative;
+}
 }
 @media(max-width:768px) {
 .Branding-header{
@@ -282,19 +294,9 @@ button , label{
 .Branding-images{
     gap:3rem;
 }
-.Branding-main{
-    overflow-x: auto;
-    overflow-y:hidden;
-    scroll-snap-type: x mandatory;
-}
+
 .Branding-title{
-    width: 300%;
-
-    display: grid;
-    grid-template-columns: repeat(3 , 1fr) ;
     gap: 2.2rem;
-
-    position: relative;
 }
 .Branding-project{
     scroll-snap-align: center;
@@ -320,4 +322,3 @@ button , label{
     gap:2rem;
 }
 }
-

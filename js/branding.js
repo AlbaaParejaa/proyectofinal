@@ -15,4 +15,3 @@ brandingProject.forEach ((_ , i) => {
         brandingContent [i].classList.add (`isVisible`)
     })
 })
-
