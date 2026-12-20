@@ -28,7 +28,7 @@
         --p-pd: 50px;
     }
 }
-@media(max-width: 375px){
+@media(max-width: 480px){
     :root{
         --p-pd: 25px;
     }
@@ -118,7 +118,7 @@ button , label{
     align-items: center;
 }
 
-.Branding-h1{
+.Branding-heading{
     color: var(--p);
     font-size: var(--t-h1);
     font-family: var(--font-primary);
@@ -186,7 +186,7 @@ button , label{
 
     display: none;
 }
-.Branding-content.isVisible{
+.Branding-content.is-visible{
     display: flex;
 }
 
@@ -303,7 +303,7 @@ button , label{
 }
 }
 
-@media(max-width:375px) {
+@media(max-width:480px) {
 .Branding-header{
     padding: 25px 25px 0 25px;
 }

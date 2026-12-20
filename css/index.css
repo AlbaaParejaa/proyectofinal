@@ -28,7 +28,7 @@
         --p-pd: 50px;
     }
 }
-@media(max-width: 375px){
+@media(max-width: 480px){
     :root{
         --p-pd: 25px;
     }
@@ -280,7 +280,7 @@ button , label{
     align-items: end;
 }
 
-.Home-h1{
+.Home-title{
     color: var(--p);
     font-size: var(--t-h2);
     font-family: var(--font-primary);
@@ -377,7 +377,7 @@ button , label{
     }
 }
 
-@media(max-width: 375px) {
+@media(max-width: 480px) {
     .Home-intro{
         gap:2rem;
     }

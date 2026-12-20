@@ -1,17 +1,27 @@
 'use strict'
 
-const brandingProject = document.querySelectorAll (`.Branding-project`)
-const brandingContent = document.querySelectorAll (`.Branding-content`)
+const brandingProject = document.querySelectorAll(`.Branding-project`)
+const brandingContent = document.querySelectorAll(`.Branding-content`)
 
-console.log (brandingProject)
-console.log (brandingContent)
+const handleProjectClick = (i) => {
 
-brandingProject.forEach ((_ , i) => {
-    brandingProject[i].addEventListener (`click` , (e)=>{
+    const content = brandingContent[i]
 
-        brandingContent.forEach((_,j)=>{
-            brandingContent[j].classList.remove(`isVisible`)
-        })
-        brandingContent [i].classList.add (`isVisible`)
+    const isOpen = content.classList.contains('is-visible')
+
+    brandingContent.forEach((item) => {
+        item.classList.remove('is-visible')
     })
+
+    if (!isOpen) {
+
+        content.classList.add('is-visible')
+
+        content.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+}
+
+brandingProject.forEach((project, i) => {
+
+    project.addEventListener('click', () => handleProjectClick(i))
 })

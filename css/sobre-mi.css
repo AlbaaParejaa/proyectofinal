@@ -28,7 +28,7 @@
         --p-pd: 50px;
     }
 }
-@media(max-width: 375px){
+@media(max-width: 480px){
     :root{
         --p-pd: 25px;
     }
@@ -552,7 +552,7 @@ button , label{
 }
 }
 
-@media(max-width:399px) {
+@media(max-width:480px) {
 .About-intro {
     width: 100%;
     margin: 0;
@@ -580,7 +580,7 @@ button , label{
     width: 100%;
 }   
 .About-educationPhoto{
-    min-height: 50vh;
+    min-height: 70vh;
 }
 .About-educationPolaroid{
     top: 24vh;
