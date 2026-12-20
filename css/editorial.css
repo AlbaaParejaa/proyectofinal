@@ -2,16 +2,16 @@
     scroll-behavior: smooth;
     font-size:100%;
 
-    /* COLORES */
+ /* Colores */
     --color-primary:#c3d5e3;
     --background-light:#EBE9E1;
     --background-dark:#222222;
     --p:#5A5A5A;
 
-    /* TIPOGRAFÍA */
+    /* Tipografía Principal*/
     --font-primary: 'DM Sans', sans-serif;
 
-    /* TIPOGRAFÍA FLUIDA */
+    /* Tipografía Fluida */
     --t-menu:clamp(18px, 2vw, 36px);
     --t-text:clamp(18px, 2.5vw, 35px);
     --t-p-s:clamp(14px, 1.5vw, 20px);
@@ -19,29 +19,30 @@
     --t-h2:clamp(24px, 3.5vw, 45px);
     --t-h3:clamp(20px, 2.5vw, 30px);
    
-    /* PADDING */
+    /* Padding */
     --p-pd: 100px;
 }
-
+    /* Padding Tablet*/
 @media(max-width: 768px){
     :root{
         --p-pd: 50px;
     }
 }
+    /* Padding Móvil*/
 @media(max-width: 480px){
     :root{
         --p-pd: 25px;
     }
 }
 
+    /* Padding Personalizado*/
 @media(max-width: 1749px) {
     :root {
         --t-h1: clamp(40px, 7vw, 100px);
     }
 }
 
-
-/* BOTÓN */
+/* Botón */
 .Button{
     padding: 0.8rem 2.5rem;
 
@@ -106,6 +107,7 @@ button , label{
     cursor: pointer;
 }
 
+/* Estilos de la página */
 .Editorial-header{
     width: 100%;
     padding: 100px 100px 0 100px;
@@ -161,6 +163,7 @@ button , label{
     background-color:rgba(214, 213, 213,50%);
 }
 
+/* Diseño responsive */
 @media(max-width:768px) {
     .Editorial-header{
         padding: 50px 50px 0 50px;
