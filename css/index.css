@@ -20,18 +20,18 @@
     --t-h3:clamp(20px, 2.5vw, 30px);
    
     /* Padding */
-    --p-pd: 100px;
+    --p-pd: 6.25rem;
 }
     /* Padding Tablet*/
 @media(max-width: 768px){
     :root{
-        --p-pd: 50px;
+        --p-pd: 3.125rem;
     }
 }
     /* Padding Móvil*/
 @media(max-width: 480px){
     :root{
-        --p-pd: 25px;
+        --p-pd: 1.5625rem;
     }
 }
 
@@ -264,7 +264,7 @@ button , label{
 
 .Home-aboutInfo{
     width: 70%;
-    margin: 0 0 0 20px;
+    margin: 0 0 0 1.25rem;
 
     color: var(--p);
     font-family: var(--font-primary);

@@ -20,18 +20,18 @@
     --t-h3:clamp(20px, 2.5vw, 30px);
    
     /* Padding */
-    --p-pd: 100px;
+    --p-pd: 6.25rem;
 }
     /* Padding Tablet*/
 @media(max-width: 768px){
     :root{
-        --p-pd: 50px;
+        --p-pd: 3.125rem;
     }
 }
     /* Padding Móvil*/
 @media(max-width: 480px){
     :root{
-        --p-pd: 25px;
+        --p-pd: 1.5625rem;
     }
 }
 
@@ -133,7 +133,7 @@ button , label{
     justify-content: center;
     align-items: center;
 
-    border-radius: 18px 18px 0 0;
+    border-radius: 1.125rem 1.125rem 0 0;
 
     font-family: var(--font-primary);
     font-size: var(--t-p-s);
@@ -151,7 +151,7 @@ button , label{
     justify-content: center;
     align-items: center;
 
-    border-radius: 18px 18px 0 0;
+    border-radius: 1.125rem 1.125rem 0 0;
 
     font-family: var(--font-primary);
     font-size: var(--t-p-s);

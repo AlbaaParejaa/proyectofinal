@@ -20,18 +20,18 @@
     --t-h3:clamp(20px, 2.5vw, 30px);
    
     /* Padding */
-    --p-pd: 100px;
+    --p-pd: 6.25rem;
 }
     /* Padding Tablet*/
 @media(max-width: 768px){
     :root{
-        --p-pd: 50px;
+        --p-pd: 3.125rem;
     }
 }
     /* Padding Móvil*/
 @media(max-width: 480px){
     :root{
-        --p-pd: 25px;
+        --p-pd: 1.5625rem;
     }
 }
 
@@ -140,7 +140,7 @@ button , label{
 
 .About-intro{
     width: 40%;
-    margin: 0 20px 0 0;
+    margin: 0 1.25rem 0 0;
 
     color: var(--p);
     font-size: var(--t-text);
@@ -170,9 +170,9 @@ button , label{
 }
 
 .About-paper{
-    width: 700px;
+    width: 43.75rem;
     min-height: 80vh;
-    padding: 50px;
+    padding: 3.125rem;
 
     background-color:rgba(214, 213, 213,85%);
     
@@ -248,7 +248,7 @@ button , label{
 
 .About-educationContainer{
     width: 100%;  
-    padding: 100px 100px 0 100px;
+    padding: 6.25rem 6.25rem 0 6.25rem;
 
     background-color: var(--background-dark);
 
@@ -423,7 +423,6 @@ button , label{
 }
 
 .About-paper {
-    width: 700px;
     max-width: 100%;
     top: 0;
     right: 0;
