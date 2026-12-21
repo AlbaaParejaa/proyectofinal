@@ -349,6 +349,25 @@ button , label{
 .Home-imgPaper:hover {
     top: -1vh;
 }
+.Home-about{
+    display: flex;
+    flex-flow: column-reverse;
+    align-items: start;
+    gap: 2rem;
+}
+.Home-aboutFile{
+    width: 100%;
+}
+.Home-aboutInfo{
+    width: 70%;
+}
+.Home-aboutPhoto {
+    width: 25%;
+    min-height: 25vw;
+}
+.Home-about .Button {
+    margin-left: auto;
+}
 }
 
 @media(max-width: 768px) {
@@ -370,25 +389,6 @@ button , label{
 }
 .Home-imgPaper:hover {
     top: 2vh;
-}
-.Home-about{
-    display: flex;
-    flex-flow: column-reverse;
-    align-items: start;
-    gap: 2rem;
-}
-.Home-aboutFile{
-    width: 100%;
-}
-.Home-aboutInfo{
-    width: 70%;
-}
-.Home-aboutPhoto {
-    width: 25%;
-    min-height: 25vw;
-}
-.Home-about .Button {
-    margin-left: auto;
 }
 }
 @media(max-width: 655px) {
@@ -416,35 +416,6 @@ button , label{
 }
 .Home-imgPaper:hover {
     top: 4vh;
-}
-}
-
-@media(max-width: 480px) {
-.Home-gallery {
-    min-height: 100vw;
-}
-.Home-imgTransparent {
-    width: 55vw;
-}
-.Home-imgFile {
-    width: 49vw;
-    right: 3vw;
-}
-.Home-imgPhoto {
-    width: 20vw;
-    right: 31vw;
-    top: 7vh;
-}
-.Home-imgPhoto:hover {
-    top: 5vh;
-}
-.Home-imgPaper {
-    width: 30vw;
-    right:5vw;
-    top:5vh;
-}
-.Home-imgPaper:hover {
-    top: 3vh;
 }
 .Home-intro{
     gap:2rem;
@@ -478,6 +449,35 @@ button , label{
 }
 .Home-about.Button {
     margin-left: 0;
+}
+}
+
+@media(max-width: 480px) {
+.Home-gallery {
+    min-height: 100vw;
+}
+.Home-imgTransparent {
+    width: 55vw;
+}
+.Home-imgFile {
+    width: 49vw;
+    right: 3vw;
+}
+.Home-imgPhoto {
+    width: 20vw;
+    right: 31vw;
+    top: 7vh;
+}
+.Home-imgPhoto:hover {
+    top: 5vh;
+}
+.Home-imgPaper {
+    width: 30vw;
+    right:5vw;
+    top:5vh;
+}
+.Home-imgPaper:hover {
+    top: 3vh;
 }
 }
 
