@@ -118,12 +118,14 @@ button , label{
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
 }
 
 .Editorial-heading{
     color: var(--p);
     font-size: var(--t-h1);
     font-family: var(--font-primary);
+    text-align: right;
     text-transform: uppercase;
 }
 
