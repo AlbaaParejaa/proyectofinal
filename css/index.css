@@ -149,9 +149,7 @@ button , label{
 
 .Home-imgTransparent{
     width: 24vw;
-    min-height: 24vw;
-
-    background-color:rgba(214, 213, 213,50%);
+    min-height: auto;
 
     position:absolute; 
     top: 22vh;
@@ -161,10 +159,8 @@ button , label{
 
 .Home-imgFile{
     width: 22vw;
-    min-height: 24vw;
+    min-height: auto;
 
-    background-color:rgba(214, 213, 213,50%);
-    
     position:absolute; 
     top:15vh;
     right: 1vw;
@@ -173,28 +169,33 @@ button , label{
 
 .Home-imgPhoto{
     width: 8vw;
-    min-height: 10vw;
-
-    background-color:rgba(214, 213, 213,50%);
+    min-height: auto;
 
     position:absolute;
-    top: 6vh;
-    right: 2vw;
-    transform: rotate(5deg);
+    top: 4vh;
+    right: 14vw;
+    transform: rotate(-5deg);
     z-index: 1;
+}
+
+.Home-imgPhoto:hover {
+    top: 0vh;
+    transform: rotate(-15deg);
 }
 
 .Home-imgPaper{
     width: 12vw;
-    min-height: 15vw;
-
-    background-color:rgba(214, 213, 213,50%);
+    min-height: auto;
     
     position:absolute;
     top: 5vh;
-    right: 10vw;
-    transform: rotate(-5deg);
+    right: 2vw;
+    transform: rotate(5deg);
     z-index: 2;
+}
+.Home-imgPaper:hover {
+    top: -3vh;
+    transform: rotate(15deg);
 }
 
 .Home-main{
@@ -232,26 +233,26 @@ button , label{
 }
 .Home-imgTransparent {
     width: 48vw;
-    min-height:45vw;
+    min-height:auto;
     right: 0vw;
 }
 
 .Home-imgFile {
     width: 44vw;
-    min-height: 45vw;
+    min-height: auto;
     right: 2vw;
 }
 
 .Home-imgPhoto {
     width: 15vw;
-    min-height: 20vw;
-    right: 3vw;
+    min-height: auto;
+    right: 30vw;
 }
 
 .Home-imgPaper {
     width: 22vw;
-    min-height: 25vw;
-    right: 22vw;
+    min-height: auto;
+    right: 3vw;
 }
 }
 
