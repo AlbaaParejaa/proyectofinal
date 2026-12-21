@@ -109,7 +109,7 @@ button , label{
 }
 
 /* Estilos de la página */
-.Artefinalizacion-header{
+.Produccion-header{
     width: 100%;
     padding: 100px 100px 0 100px;
 
@@ -119,10 +119,10 @@ button , label{
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    gap: 1rem;
+    gap: 2rem;
 }
 
-.Artefinalizacion-heading{
+.Produccion-heading{
     color: var(--p);
     font-size: var(--t-h1);
     font-family: var(--font-primary);
@@ -130,7 +130,7 @@ button , label{
     text-transform: uppercase;
 }
 
-.Artefinalizacion-main{
+.Produccion-main{
     width: 100%;
     min-height: 70vh;
     padding: var(--p-pd);
@@ -142,7 +142,7 @@ button , label{
     gap:2rem;
 }
 
-.Artefinalizacion-title{
+.Produccion-title{
     color: var(--p);
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
@@ -154,11 +154,11 @@ button , label{
     gap: 5rem;
 }
 
-.Artefinalizacion-projectTitle{
+.Produccion-projectTitle{
     font-size: var(--t-h3);
 }
 
-.Artefinalizacion-projectImage{
+.Produccion-projectImage{
     width: 100%;
     min-height: 60vh;
     margin: 2rem 0 0 0;
@@ -168,11 +168,11 @@ button , label{
 
 /* Diseño responsive */
 @media(max-width:768px) {
-    .Artefinalizacion-header{
+    .Produccion-header{
         padding: 50px 50px 0 50px;
     }
 
-    .Artefinalizacion-title{
+    .Produccion-title{
         display: flex;
         flex-flow: column nowrap;
         gap: 3rem;
@@ -180,7 +180,7 @@ button , label{
 }
 
 @media(max-width:480px) {
-    .Artefinalizacion-header{
+    .Produccion-header{
         padding: 25px 25px 0 25px;
     }
 }
