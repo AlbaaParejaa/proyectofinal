@@ -1,0 +1,257 @@
+:root{
+    scroll-behavior: smooth;
+    font-size:100%;
+
+ /* Colores */
+    --color-primary:#c3d5e3;
+    --background-light:#EBE9E1;
+    --background-dark:#222222;
+    --p:#5A5A5A;
+
+    /* Tipografía Principal*/
+    --font-primary: 'DM Sans', sans-serif;
+
+    /* Tipografía Fluida */
+    --t-menu:clamp(18px, 2vw, 36px);
+    --t-text:clamp(18px, 2.5vw, 35px);
+    --t-p-s:clamp(14px, 1.5vw, 20px);
+    --t-h1:clamp(40px, 8vw, 120px);
+    --t-h2:clamp(24px, 3.5vw, 45px);
+    --t-h3:clamp(20px, 2.5vw, 30px);
+   
+    /* Padding */
+    --p-pd: 100px;
+}
+    /* Padding Tablet*/
+@media(max-width: 768px){
+    :root{
+        --p-pd: 50px;
+    }
+}
+    /* Padding Móvil*/
+@media(max-width: 480px){
+    :root{
+        --p-pd: 25px;
+    }
+}
+
+    /* Padding Personalizado*/
+@media(max-width: 1749px) {
+    :root {
+        --t-h1: clamp(40px, 7vw, 100px);
+    }
+}
+
+
+/* Botón */
+.Button{
+    padding: 0.8rem 2.5rem;
+
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    color: var(--background-dark);
+    font-size: var(--t-p-s);
+    font-family: var(--font-primary);
+}
+
+.Button:hover{
+    background-color: var(--background-light);
+    border: 1px solid var(--p);
+    color: var(--p);
+}
+
+*{
+    margin:0;
+    padding:0;
+    border: 0;
+    box-sizing: border-box;
+}
+li{
+    list-style: none;
+}
+a{
+    display: block;
+    color:inherit;
+    text-decoration: none;
+}
+p a{
+    display: inline;
+}
+h1 , h2 , h3 , h4 , h5 , h6 , strong , em , mark, pre, code{
+    font:inherit;
+}
+mark{
+    background-color:transparent;
+}
+picture , img, video , iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: initial;
+}
+svg{
+    display: block;
+    width: initial;
+    height: initial;
+    fill: currentColor;
+}
+
+form , input , select , option , textarea , label , fieldset , legend , button{
+    display: block;
+    font:inherit;
+    background-color: initial;
+}
+fieldset {
+    border : none ;
+}
+button , label{
+    cursor: pointer;
+}
+
+/* Estilos de la página */
+.Header-nav{
+    width: 100%;
+    min-height: 6rem;
+    padding: 0 5vw;
+
+    background-color: var(--color-primary);
+
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: flex-end;
+    gap: 1rem;
+}
+.Header-tabProjects{
+    width: 12.8rem;
+    min-height: 2.8rem;
+    padding: 0 2rem;
+
+    position: relative;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 18px 18px 0 0;
+
+    font-family: var(--font-primary);
+    font-size: var(--t-p-s);
+    text-transform: uppercase;
+}
+.Header-tabMenu{
+    width: 12.8rem;
+    min-height: 2.8rem;
+    padding: 0 2rem;
+
+    position: relative;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 18px 18px 0 0;
+
+    font-family: var(--font-primary);
+    font-size: var(--t-p-s);
+    text-transform: uppercase;
+}
+
+.Header-tabProjects{
+    background-color: var(--background-light);
+    color: var(--p);
+}
+
+.Header-tabMenu{
+    background-color: var(--background-dark);
+    color: var(--background-light);
+}
+
+.Header-tabProjects.is-active{
+    z-index: 1;
+}
+
+.Header-tabMenu.is-active{
+    z-index: 1;
+}
+
+.Menu-header{
+    width: 100%;
+    min-height: 90vh;
+    padding: var(--p-pd);
+    background-color:var(--background-dark);
+
+    display:flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+.Menu-nav{
+    color: var(--background-light);
+    font-size: var(--t-h1);
+    font-family: var(--font-primary);
+
+    display: flex;
+    flex-flow:column nowrap;
+    align-items: start;
+}
+
+.Menu-link:hover{
+    color: var(--color-primary);
+}
+
+/* Mostrar y ocultar vistas */
+.Branding-view{
+    display: none;
+}
+.Editorial-view{
+    display: none;
+}
+.Produccion-view{
+    display: none;
+}
+.Web-view{
+    display: none;
+}
+.About-view{
+    display: none;
+}
+.Menu-view{
+    display: none;
+}
+.Branding-view.is-active{
+    display: block;
+}
+.Editorial-view.is-active{
+    display: block;
+}
+.Produccion-view.is-active{
+    display: block;
+}
+.Web-view.is-active{
+    display: block;
+}
+.About-view.is-active{
+    display: block;
+}
+.Menu-view.is-active{
+    display: block;
+}
+
+@media(max-width:1200px) {
+    .Menu-header{
+        min-height: 60vh;
+    }
+}
+@media(max-width:950px) {
+    .Menu-header{
+        min-height: 50vh;
+    }
+}
+
+@media(max-width:590px) {
+    .Menu-header{
+        min-height: 30vh;
+    }
+}

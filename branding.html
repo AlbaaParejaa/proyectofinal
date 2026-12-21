@@ -7,14 +7,18 @@
     <title>Branding | Alba Pareja</title>
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/branding.css">
+    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="js/branding.js" defer></script>
+    <script src="js/header.js" defer></script>
 
     <!-- Tipografía usada -->
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
     <!-- Descripción de la página para buscadores -->
     <meta name="description" content="Proyectos de identidad visual, branding y diseño gráfico.">
 
@@ -36,185 +40,272 @@
 </head>
 
 <body>
-    <!-- Cabecera -->
-    <header class="Branding-header">
-        <nav class="Branding-nav">
-            <a href="index.html" class="Button">Home</a>
-        </nav>
-        <h1 class="Branding-heading">branding</h1>
-    </header>
+    <!-- Navegación de carpetas -->
+    <nav class="Header-nav">
+        <button class="Header-tabProjects is-active" type="button">proyectos</button>
+        <button class="Header-tabMenu" type="button">menú</button>
+    </nav>
 
-     <!-- Proyectos -->
-    <main class="Branding-main">
-        <div class="Branding-title">
-            <!-- Primer proyecto -->
-            <article class="Branding-project">
-                <h2 class="Branding-projectTitle">Casa del Libro</h2>
-                <p class="Branding-projectCategory">Rebranding · Identidad visual</p>
-                <div class="Branding-projectImage">
-                    <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro" class="Branding-projectImg" loading="lazy">
-                </div>
-            </article>
-            <!-- Segundo proyecto -->
-            <article class="Branding-project">
-                <h2 class="Branding-projectTitle">Nombre proyecto</h2>
-                <p class="Branding-projectCategory">Categorías que ocupa</p>
-                <div class="Branding-projectImage">
-                    <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro" class="Branding-projectImg" loading="lazy">
-                </div>
-            </article>
-            <!-- Tercer proyecto -->
-            <article class="Branding-project">
-                <h2 class="Branding-projectTitle">Nombre proyecto</h2>
-                <p class="Branding-projectCategory">Categorías que ocupa</p>
-                <div class="Branding-projectImage">
-                    <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro" class="Branding-projectImg" loading="lazy">
-                </div>
-            </article>
-        </div>
-    </main>
+    <!-- Vista de proyectos -->
+    <div class="Branding-view is-active">
 
-    <!-- Galería del proyecto -->
-    <div class="Branding-gallery">
-        <!-- Primer bloque de contenido del proyecto -->
-        <div class="Branding-content">
-            <section class="Branding-info">
-                <div class="Branding-infoTitle">
-                    <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
-                    <p class="Branding-infoSubtitle">Sector [Librería]</p>
-                </div>
-                <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa del
-                    Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y reconocimiento.
-                    Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y una
-                    selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
-                    conectando con nuevos lectores sin perder la identidad de la marca.</p>
-            </section>
-            <!-- Herramientas, categoría y área de trabajo -->
-            <section class="Branding-details">
-                <div class="Branding-detailsTools">
-                    <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
-                    <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · Indesing</p>
-                </div>
-                <div class="Branding-detailsCategory">
-                    <h3 class="Branding-detailsTitle">Categoría</h3>
-                    <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
-                </div>
-                <div class="Branding-detailsArea">
-                    <h3 class="Branding-detailsTitle">Área de trabajo</h3>
-                    <p class="Branding-detailsDescription">Diseño de identidad visual</p>
-                </div>
-            </section>
-            <!-- Galería visual del proyecto -->
-            <div class="Branding-images">
-                <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro" src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
-                <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro" src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
-                <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro" class="Branding-cdlCardImage" loading="lazy">
-                <img src="assets/tipografia-cdl.webp" alt="Selección tipográfica de la identidad visual de Casa del Libro" class="Branding-cdlTypography" loading="lazy">
-                <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digital" class="Branding-cdlApp" loading="lazy">
-                <img src="assets/paleta-cdl.webp" alt="Paleta cromática de la nueva identidad visual de Casa del Libro" class="Branding-cdlPalette" loading="lazy">
-                <div class="Branding-cdlBookmark">
-                    <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro" class="Branding-cdlBookmarkImage" loading="lazy">
-                    <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad de
-                        marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles inspirados
-                        en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su pasión
-                        por los libros</p>
-                </div>
-                <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro" src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
+        <!-- Vista de Branding-->
+        <header class="Branding-header">
+            <nav class="Branding-nav">
+                <a href="index.html" class="Button">Home</a>
+            </nav>
+            <h1 class="Branding-heading">branding</h1>
+        </header>
+
+        <!-- Proyectos -->
+        <main class="Branding-main">
+            <div class="Branding-title">
+                <!-- Primer proyecto -->
+                <article class="Branding-project">
+                    <h2 class="Branding-projectTitle">Casa del Libro</h2>
+                    <p class="Branding-projectCategory">Rebranding · Identidad visual</p>
+                    <div class="Branding-projectImage">
+                        <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro"
+                            class="Branding-projectImg" loading="lazy">
+                    </div>
+                </article>
+                <!-- Segundo proyecto -->
+                <article class="Branding-project">
+                    <h2 class="Branding-projectTitle">Nombre proyecto</h2>
+                    <p class="Branding-projectCategory">Categorías que ocupa</p>
+                    <div class="Branding-projectImage">
+                        <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro"
+                            class="Branding-projectImg" loading="lazy">
+                    </div>
+                </article>
+                <!-- Tercer proyecto -->
+                <article class="Branding-project">
+                    <h2 class="Branding-projectTitle">Nombre proyecto</h2>
+                    <p class="Branding-projectCategory">Categorías que ocupa</p>
+                    <div class="Branding-projectImage">
+                        <img src="assets/portada-proyecto-cdls.webp" alt="Identidad visual renovada de Casa del Libro"
+                            class="Branding-projectImg" loading="lazy">
+                    </div>
+                </article>
             </div>
-        </div>
-        <!-- Segundo bloque de contenido del proyecto -->
-        <div class="Branding-content">
-            <section class="Branding-info">
-                <div class="Branding-infoTitle">
-                    <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
-                    <p class="Branding-infoSubtitle">Sector [Librería]</p>
+        </main>
+
+        <!-- Galería del proyecto -->
+        <div class="Branding-gallery">
+            <!-- Primer bloque de contenido del proyecto -->
+            <div class="Branding-content">
+                <section class="Branding-info">
+                    <div class="Branding-infoTitle">
+                        <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
+                        <p class="Branding-infoSubtitle">Sector [Librería]</p>
+                    </div>
+                    <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa
+                        del
+                        Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y
+                        reconocimiento.
+                        Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y
+                        una
+                        selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
+                        conectando con nuevos lectores sin perder la identidad de la marca.</p>
+                </section>
+                <!-- Herramientas, categoría y área de trabajo -->
+                <section class="Branding-details">
+                    <div class="Branding-detailsTools">
+                        <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
+                        <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · Indesing</p>
+                    </div>
+                    <div class="Branding-detailsCategory">
+                        <h3 class="Branding-detailsTitle">Categoría</h3>
+                        <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
+                    </div>
+                    <div class="Branding-detailsArea">
+                        <h3 class="Branding-detailsTitle">Área de trabajo</h3>
+                        <p class="Branding-detailsDescription">Diseño de identidad visual</p>
+                    </div>
+                </section>
+                <!-- Galería visual del proyecto -->
+                <div class="Branding-images">
+                    <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro"
+                        src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro"
+                        src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
+                    <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro"
+                        class="Branding-cdlCardImage" loading="lazy">
+                    <img src="assets/tipografia-cdl.webp"
+                        alt="Selección tipográfica de la identidad visual de Casa del Libro"
+                        class="Branding-cdlTypography" loading="lazy">
+                    <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digital"
+                        class="Branding-cdlApp" loading="lazy">
+                    <img src="assets/paleta-cdl.webp"
+                        alt="Paleta cromática de la nueva identidad visual de Casa del Libro"
+                        class="Branding-cdlPalette" loading="lazy">
+                    <div class="Branding-cdlBookmark">
+                        <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro"
+                            class="Branding-cdlBookmarkImage" loading="lazy">
+                        <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad
+                            de
+                            marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles
+                            inspirados
+                            en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su
+                            pasión
+                            por los libros</p>
+                    </div>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro"
+                        src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
                 </div>
-                <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa del
-                    Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y reconocimiento.
-                    Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y una
-                    selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
-                    conectando con nuevos lectores sin perder la identidad de la marca.</p>
-            </section>
-            <!-- Herramientas, categoría y área de trabajo -->
-            <section class="Branding-details">
-                <div class="Branding-detailsTools">
-                    <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
-                    <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · InDesing</p>
-                </div>
-                <div class="Branding-detailsCategory">
-                    <h3 class="Branding-detailsTitle">Categoría</h3>
-                    <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
-                </div>
-                <div class="Branding-detailsArea">
-                    <h3 class="Branding-detailsTitle">Área de trabajo</h3>
-                    <p class="Branding-detailsDescription">Diseño de identidad visual</p>
-                </div>
-            </section>
-            <!-- Galería visual del proyecto -->
-            <div class="Branding-images">
-                <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro" src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
-                <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro" src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
-                <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro" class="Branding-cdlCardImage" loading="lazy">
-                <img src="assets/tipografia-cdl.webp" alt="Selección tipográfica de la identidad visual de Casa del Libro" class="Branding-cdlTypography" loading="lazy">
-                <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digita" class="Branding-cdlApp" loading="lazy">
-                <img src="assets/paleta-cdl.webp" alt="Paleta cromática de la nueva identidad visual de Casa del Libro" class="Branding-cdlPalette" loading="lazy">
-                <div class="Branding-cdlBookmark">
-                    <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro" class="Branding-cdlBookmarkImage" loading="lazy">
-                    <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad de
-                        marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles inspirados
-                        en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su pasión
-                        por los libros</p>
-                </div>
-                <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro" src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
             </div>
-        </div>
-        <!-- Tercer bloque de contenido del proyecto -->
-        <div class="Branding-content">
-            <section class="Branding-info">
-                <div class="Branding-infoTitle">
-                    <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
-                    <p class="Branding-infoSubtitle">Sector [Librería]</p>
+            <!-- Segundo bloque de contenido del proyecto -->
+            <div class="Branding-content">
+                <section class="Branding-info">
+                    <div class="Branding-infoTitle">
+                        <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
+                        <p class="Branding-infoSubtitle">Sector [Librería]</p>
+                    </div>
+                    <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa
+                        del
+                        Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y
+                        reconocimiento.
+                        Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y
+                        una
+                        selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
+                        conectando con nuevos lectores sin perder la identidad de la marca.</p>
+                </section>
+                <!-- Herramientas, categoría y área de trabajo -->
+                <section class="Branding-details">
+                    <div class="Branding-detailsTools">
+                        <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
+                        <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · InDesing</p>
+                    </div>
+                    <div class="Branding-detailsCategory">
+                        <h3 class="Branding-detailsTitle">Categoría</h3>
+                        <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
+                    </div>
+                    <div class="Branding-detailsArea">
+                        <h3 class="Branding-detailsTitle">Área de trabajo</h3>
+                        <p class="Branding-detailsDescription">Diseño de identidad visual</p>
+                    </div>
+                </section>
+                <!-- Galería visual del proyecto -->
+                <div class="Branding-images">
+                    <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro"
+                        src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro"
+                        src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
+                    <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro"
+                        class="Branding-cdlCardImage" loading="lazy">
+                    <img src="assets/tipografia-cdl.webp"
+                        alt="Selección tipográfica de la identidad visual de Casa del Libro"
+                        class="Branding-cdlTypography" loading="lazy">
+                    <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digita"
+                        class="Branding-cdlApp" loading="lazy">
+                    <img src="assets/paleta-cdl.webp"
+                        alt="Paleta cromática de la nueva identidad visual de Casa del Libro"
+                        class="Branding-cdlPalette" loading="lazy">
+                    <div class="Branding-cdlBookmark">
+                        <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro"
+                            class="Branding-cdlBookmarkImage" loading="lazy">
+                        <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad
+                            de
+                            marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles
+                            inspirados
+                            en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su
+                            pasión
+                            por los libros</p>
+                    </div>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro"
+                        src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
                 </div>
-                <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa del
-                    Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y reconocimiento.
-                    Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y una
-                    selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
-                    conectando con nuevos lectores sin perder la identidad de la marca.</p>
-            </section>
-            <!-- Herramientas, categoría y área de trabajo -->
-            <section class="Branding-details">
-                <div class="Branding-detailsTools">
-                    <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
-                    <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · Indesing</p>
+            </div>
+            <!-- Tercer bloque de contenido del proyecto -->
+            <div class="Branding-content">
+                <section class="Branding-info">
+                    <div class="Branding-infoTitle">
+                        <h2 class="Branding-infoProjectTitle">Proyecto [Casa del Libro]</h2>
+                        <p class="Branding-infoSubtitle">Sector [Librería]</p>
+                    </div>
+                    <p class="Branding-infoDescription">Proyecto conceptual de rediseño de identidad visual para Casa
+                        del
+                        Libro. La propuesta busca actualizar la imagen de la marca manteniendo su esencia y
+                        reconocimiento.
+                        Se desarrolla un nuevo lenguaje visual a través de un logotipo renovado, una paleta cromática y
+                        una
+                        selección tipográfica. El objetivo es transmitir una imagen más actual, cercana y reconocible,
+                        conectando con nuevos lectores sin perder la identidad de la marca.</p>
+                </section>
+                <!-- Herramientas, categoría y área de trabajo -->
+                <section class="Branding-details">
+                    <div class="Branding-detailsTools">
+                        <h3 class="Branding-detailsTitle">Herramientas empleadas</h3>
+                        <p class="Branding-detailsDescription">Adobe Illustrator · Photoshop · Indesing</p>
+                    </div>
+                    <div class="Branding-detailsCategory">
+                        <h3 class="Branding-detailsTitle">Categoría</h3>
+                        <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
+                    </div>
+                    <div class="Branding-detailsArea">
+                        <h3 class="Branding-detailsTitle">Área de trabajo</h3>
+                        <p class="Branding-detailsDescription">Diseño de identidad visual</p>
+                    </div>
+                </section>
+                <!-- Galería visual del proyecto -->
+                <div class="Branding-images">
+                    <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro"
+                        src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro"
+                        src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
+                    <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro"
+                        class="Branding-cdlCardImage" loading="lazy">
+                    <img src="assets/tipografia-cdl.webp"
+                        alt="Selección tipográfica de la identidad visual de Casa del Libro"
+                        class="Branding-cdlTypography" loading="lazy">
+                    <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digita"
+                        class="Branding-cdlApp" loading="lazy">
+                    <img src="assets/paleta-cdl.webp"
+                        alt="Paleta cromática de la nueva identidad visual de Casa del Libro"
+                        class="Branding-cdlPalette" loading="lazy">
+                    <div class="Branding-cdlBookmark">
+                        <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro"
+                            class="Branding-cdlBookmarkImage" loading="lazy">
+                        <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad
+                            de
+                            marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles
+                            inspirados
+                            en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su
+                            pasión
+                            por los libros</p>
+                    </div>
+                    <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro"
+                        src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
                 </div>
-                <div class="Branding-detailsCategory">
-                    <h3 class="Branding-detailsTitle">Categoría</h3>
-                    <p class="Branding-detailsDescription">Rebranding · Identidad visual</p>
-                </div>
-                <div class="Branding-detailsArea">
-                    <h3 class="Branding-detailsTitle">Área de trabajo</h3>
-                    <p class="Branding-detailsDescription">Diseño de identidad visual</p>
-                </div>
-            </section>
-            <!-- Galería visual del proyecto -->
-            <div class="Branding-images">
-                <video loop autoplay muted playsinline aria-label="Video diseño de portada Casa del Libro" src="assets/portada-cdl.mp4" class="Branding-cdlLogo"></video>
-                <video loop autoplay muted playsinline aria-label="Video diseño de tarjetas Casa del Libro" src="assets/gift-tarjeta-cdl.mp4" class="Branding-cdlCardVideo"></video>
-                <img src="assets/tarjetas-juntas-cdl.webp" alt="Diseño de tarjetas corporativas de Casa del Libro" class="Branding-cdlCardImage" loading="lazy">
-                <img src="assets/tipografia-cdl.webp" alt="Selección tipográfica de la identidad visual de Casa del Libro" class="Branding-cdlTypography" loading="lazy">
-                <img src="assets/logo-web-cdl.jpg" alt="Aplicación del logotipo de Casa del Libro en diseño digita" class="Branding-cdlApp" loading="lazy">
-                <img src="assets/paleta-cdl.webp" alt="Paleta cromática de la nueva identidad visual de Casa del Libro" class="Branding-cdlPalette" loading="lazy">
-                <div class="Branding-cdlBookmark">
-                    <img src="assets/marcapaginas-unidad-cdl.jpg" alt="Diseño modelos marcapaginas Casa del Libro" class="Branding-cdlBookmarkImage" loading="lazy">
-                    <p class="Branding-cdlBookmarkDescription">Una colección de papelería que traslada la identidad de
-                        marca al universo literario. Cada pieza combina diseño, impresión y pequeños detalles inspirados
-                        en la lectura, creando objetos funcionales que conectan con los lectores y fomentan su pasión
-                        por los libros</p>
-                </div>
-                <video loop autoplay muted playsinline aria-label="Video diseño de marcapáginas Casa del Libro" src="assets/marcapaginas-cdl.mp4" class="Branding-cdlBookmarkVideo"></video>
             </div>
         </div>
     </div>
+
+    <!-- Vista del menú -->
+    <div class="Menu-view">
+        <header class="Menu-header">
+            <nav class="Menu-nav">
+                <ul class="Menu-list">
+                    <li class="Menu-item">
+                        <a href="branding.html" class="Menu-link">Branding</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="web.html" class="Menu-link">Diseño web</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="editorial.html" class="Menu-link">Diseño editorial</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="produccion.html" class="Menu-link">Producción gráfica</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="sobre-mi.html" class="Menu-link">Sobre mí</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
 
     <!-- Footer -->
     <footer class="Footer">
@@ -225,13 +316,16 @@
                 <!-- Enlaces perfiles profesionales -->
                 <ul class="Footer-socialList">
                     <li class="Footer-socialItem">
-                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
+                        <a href="mailto:alba.pareja.rio@gmail.com"
+                            class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" >Behance</a>
+                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank"
+                            rel="noopener noreferrer">Behance</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink"
+                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </li>
                 </ul>
             </div>

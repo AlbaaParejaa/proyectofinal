@@ -1,77 +1,120 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artefinalización | Alba Pareja</title>
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/produccion.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="js/header.js" defer></script>
     <script src="js/index.js" defer></script>
 
     <!-- Tipografía usada -->
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
 
     <!-- Descripción de la página para buscadores -->
-    <meta name="description" content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
+    <meta name="description"
+        content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
 
     <!-- Metadatos para compartir la página en redes sociales -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Producción Gráfica — Alba Pareja">
-    <meta property="og:description" content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
+    <meta property="og:description"
+        content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
     <meta property="og:image" content="assets/portfolio-preview.webp">
     <meta property="og:url" content="https://albapareja.com/producciongrafica.html">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://albapareja.com/producciongrafica.html">
     <meta name="twitter:title" content="Producción Gráfica — Alba Pareja">
-    <meta name="twitter:description" content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
+    <meta name="twitter:description"
+        content="Proyectos de producción gráfica, preparación de archivos y diseño para impresión.">
     <meta name="twitter:image" content="assets/portfolio-preview.webp">
 
     <!-- Icono de la página -->
     <link rel="icon" href="assets/favicon.svg">
 </head>
+
 <body>
-    <!-- Cabecera -->
-    <header class="Produccion-header">
-        <nav class="Produccion-nav">
-            <a href="index.html" class="Button">Home</a>
-        </nav>
-        <h1 class="Produccion-heading">producción gráfica</h1>
-    </header>
+    <!-- Navegación de carpetas -->
+    <nav class="Header-nav">
+        <button class="Header-tabProjects is-active" type="button">proyectos</button>
+        <button class="Header-tabMenu" type="button">menú</button>
+    </nav>
 
-    <!-- Proyectos -->
-    <main class="Produccion-main">
-        <div class="Produccion-title">
-            <!-- Primer proyecto -->
-            <article class="Produccion-project">
-                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                <div class="Produccion-projectImage">
-                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                </div>
-            </article>
-            <!-- Segundo proyecto -->
-            <article class="Produccion-project">
-                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                <div class="Produccion-projectImage">
-                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                </div>
-            </article>
-            <!-- Tercer proyecto -->
-            <article class="Produccion-project">
-                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                <div class="Produccion-projectImage">
-                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                </div>
-            </article>
-        </div>
-    </main>
+    <!-- Vista de proyectos -->
+    <div class="Produccion-view is-active">
 
+        <!-- Vista de producción- -->
+        <header class="Produccion-header">
+            <nav class="Produccion-nav">
+                <a href="index.html" class="Button">Home</a>
+            </nav>
+            <h1 class="Produccion-heading">producción gráfica</h1>
+        </header>
+
+        <!-- Proyectos -->
+        <main class="Produccion-main">
+            <div class="Produccion-title">
+                <!-- Primer proyecto -->
+                <article class="Produccion-project">
+                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                    <div class="Produccion-projectImage">
+                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                    </div>
+                </article>
+                <!-- Segundo proyecto -->
+                <article class="Produccion-project">
+                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                    <div class="Produccion-projectImage">
+                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                    </div>
+                </article>
+                <!-- Tercer proyecto -->
+                <article class="Produccion-project">
+                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                    <div class="Produccion-projectImage">
+                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <!-- Vista del menú -->
+    <div class="Menu-view">
+        <header class="Menu-header">
+            <nav class="Menu-nav">
+                <ul class="Menu-list">
+                    <li class="Menu-item">
+                        <a href="branding.html" class="Menu-link">Branding</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="web.html" class="Menu-link">Diseño web</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="editorial.html" class="Menu-link">Diseño editorial</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="produccion.html" class="Menu-link">Producción gráfica</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="sobre-mi.html" class="Menu-link">Sobre mí</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
     <!-- Footer -->
     <footer class="Footer">
         <div class="Footer-contact">
@@ -81,13 +124,16 @@
                 <!-- Enlaces perfiles profesionales -->
                 <ul class="Footer-socialList">
                     <li class="Footer-socialItem">
-                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
+                        <a href="mailto:alba.pareja.rio@gmail.com"
+                            class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" >Behance</a>
+                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank"
+                            rel="noopener noreferrer">Behance</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink"
+                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </li>
                 </ul>
             </div>
@@ -102,4 +148,5 @@
         </div>
     </footer>
 </body>
+
 </html>

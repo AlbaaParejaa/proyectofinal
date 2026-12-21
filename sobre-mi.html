@@ -6,14 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre mí|Alba Pareja</title>
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/sobre-mi.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="js/header.js" defer></script>
     <script src="js/index.js" defer></script>
 
     <!-- Tipografía usada -->
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
 
     <!-- Descripción de la página para buscadores -->
     <meta name="description" content="Conoce mi trayectoria, formación y habilidades en diseño gráfico y web.">
@@ -29,147 +33,201 @@
     <meta name="twitter:url" content="https://albapareja.com/aboutme.html">
     <meta name="twitter:title" content="Sobre mí — Alba Pareja">
     <meta name="twitter:description" content="Conoce mi trayectoria, formación y habilidades en diseño gráfico y web.">
-    <meta name="twitter:image" content="assets/portfolio-preview.webp">    
+    <meta name="twitter:image" content="assets/portfolio-preview.webp">
 
     <!-- Icono de la página -->
     <link rel="icon" href="assets/favicon.svg">
 </head>
 
 <body>
-    <!-- Cabecera con enlace a la home -->
-    <header class="About-header">
-        <nav class="About-nav">
-            <a href="index.html" class="Button">Home</a>
-        </nav>
-    </header>
+    <!-- Navegación de carpetas -->
+    <nav class="Header-nav">
+        <button class="Header-tabProjects is-active" type="button">sobre mí</button>
+        <button class="Header-tabMenu" type="button">menú</button>
+    </nav>
 
-    <main class="About-main">
-        <div class="About-content">
-            <!-- Presentación personal y disponibilidad -->
-            <div class="About-intro">
-                <p class="About-description">Me considero una persona amable, activa y profundamente comprometida. Mi
-                    mente está en constante ebullición, lo que me impulsa a explorar siempre nuevas ideas y a cuidar
-                    cada mínimo detalle. En los equipos en los que he estado, siempre me ha gustado ir un paso más allá
-                    de mi puesto para ayudar a mis compañeros y aportar valor real.</p>
-                <p class="About-availability">Tengo total disponibilidad para adaptarme a horarios y asumir
-                    responsabilidades inmediatas.</p>
-            </div>
-            
-            <div class="About-career">
-                <!-- Background con experiencia y trayectoria -->
-                <div class="About-background">
-                    <!-- Background con experiencia profesional en Wake Up -->
-                    <p class="About-backgroundWakePosition">Diseñadora gráfica y marketing digital.</p>
-                    <p class="About-backgroundWakeDescription">Formé parte del departamento de marketing digital de la
-                        agencia. Me encargué principalmente del diseño gráfico, tanto digital como offline (creación de
-                        catálogos, vallas publicitarias, folletos y material impreso). En paralelo, también desempeñé
-                        tareas de diseño de campañas de social ads, gestión de cuentas, community management, edición de
-                        vídeos y realización de sesiones fotográficas.</p>
-                        <!-- Background con experiencia profesional en Artemisa -->
-                    <p class="About-backgroundArtemisaPosition">Diseñadora gráfica.</p>
-                    <p class="About-backgroundArtemisaDescription">Centré mi labor fundamentalmente en el diseño
-                        gráfico, encargándome de la creación de identidades visuales, campañas, cartelería y catálogos.
-                        Además, asumí responsabilidades clave en la organización de eventos y la gestión de la
-                        comunicación y redes sociales de la marca.</p>
+    <!-- Vista de proyectos -->
+    <div class="About-view is-active">
+
+        <!-- Vista de Sobre mí-->
+        <header class="About-header">
+            <nav class="About-nav">
+                <a href="index.html" class="Button">Home</a>
+            </nav>
+        </header>
+
+        <main class="About-main">
+            <div class="About-content">
+                <!-- Presentación personal y disponibilidad -->
+                <div class="About-intro">
+                    <p class="About-description">Me considero una persona amable, activa y profundamente comprometida.
+                        Mi
+                        mente está en constante ebullición, lo que me impulsa a explorar siempre nuevas ideas y a cuidar
+                        cada mínimo detalle. En los equipos en los que he estado, siempre me ha gustado ir un paso más
+                        allá
+                        de mi puesto para ayudar a mis compañeros y aportar valor real.</p>
+                    <p class="About-availability">Tengo total disponibilidad para adaptarme a horarios y asumir
+                        responsabilidades inmediatas.</p>
                 </div>
 
-                <!-- Papel con experiencia y trayectoria -->
-                <div class="About-paper">
-                    <h1 class="About-title">Mi trayectoria profesional</h1>
-                    <div class="About-jobs">
-                        <div class="About-wake">
-                            <!-- Papel con datos de puesto en Wake Up -->
-                            <article class="About-wakeWork">
-                                <h3 class="About-wakeTitle">Wake Up</h3>
-                                <p class="About-wakeDate">[2023 - Presente]</p>
-                                <p class="About-wakeYears">2 años y medio</p>
-                            </article>
+                <div class="About-career">
+                    <!-- Background con experiencia y trayectoria -->
+                    <div class="About-background">
+                        <!-- Background con experiencia profesional en Wake Up -->
+                        <p class="About-backgroundWakePosition">Diseñadora gráfica y marketing digital.</p>
+                        <p class="About-backgroundWakeDescription">Formé parte del departamento de marketing digital de
+                            la
+                            agencia. Me encargué principalmente del diseño gráfico, tanto digital como offline (creación
+                            de
+                            catálogos, vallas publicitarias, folletos y material impreso). En paralelo, también
+                            desempeñé
+                            tareas de diseño de campañas de social ads, gestión de cuentas, community management,
+                            edición de
+                            vídeos y realización de sesiones fotográficas.</p>
+                        <!-- Background con experiencia profesional en Artemisa -->
+                        <p class="About-backgroundArtemisaPosition">Diseñadora gráfica.</p>
+                        <p class="About-backgroundArtemisaDescription">Centré mi labor fundamentalmente en el diseño
+                            gráfico, encargándome de la creación de identidades visuales, campañas, cartelería y
+                            catálogos.
+                            Además, asumí responsabilidades clave en la organización de eventos y la gestión de la
+                            comunicación y redes sociales de la marca.</p>
+                    </div>
 
-                            <!-- Papel con experiencia profesional en Wake Up -->
-                            <article class="About-wakeDescription">
-                                <h4 class="About-wakePosition">Diseñadora gráfica y marketing digital.</h4>
-                                <p class="About-wakeResponsability">Formé parte del departamento de marketing digital de
-                                    la agencia. Me encargué principalmente del diseño gráfico, tanto digital como
-                                    offline (creación de catálogos, vallas publicitarias, folletos y material impreso).
-                                    En paralelo, también desempeñé tareas de diseño de campañas de social ads, gestión
-                                    de cuentas, community management, edición de vídeos y realización de sesiones
-                                    fotográficas.</p>
-                            </article>
-                        </div>
-                        <div class="About-artemisa">
-                            <!-- Papel con datos de puesto en Artemisa -->
-                            <article class="About-artemisaWork">
-                                <h3 class="About-artemisaTitle">Artemisa</h3>
-                                <p class="About-artemisaDate">[2020 - Presente]</p>
-                                <p class="About-artemisaYears">6 años</p>
-                            </article>
+                    <!-- Papel con experiencia y trayectoria -->
+                    <div class="About-paper">
+                        <h1 class="About-title">Mi trayectoria profesional</h1>
+                        <div class="About-jobs">
+                            <div class="About-wake">
+                                <!-- Papel con datos de puesto en Wake Up -->
+                                <article class="About-wakeWork">
+                                    <h3 class="About-wakeTitle">Wake Up</h3>
+                                    <p class="About-wakeDate">[2023 - Presente]</p>
+                                    <p class="About-wakeYears">2 años y medio</p>
+                                </article>
 
-                            <!-- Papel con experiencia profesional en Artemisa -->
-                            <article class="About-artemisaDescription">
-                                <h4 class="About-artemisaPosition">Diseñadora gráfica.</h4>
-                                <p class="About-artemisaResponsability">Centré mi labor fundamentalmente en el diseño
-                                    gráfico, encargándome de la creación de identidades visuales, campañas, cartelería y
-                                    catálogos. Además, asumí responsabilidades clave en la organización de eventos y la
-                                    gestión de la comunicación y redes sociales de la marca.</p>
-                            </article>
+                                <!-- Papel con experiencia profesional en Wake Up -->
+                                <article class="About-wakeDescription">
+                                    <h4 class="About-wakePosition">Diseñadora gráfica y marketing digital.</h4>
+                                    <p class="About-wakeResponsability">Formé parte del departamento de marketing
+                                        digital de
+                                        la agencia. Me encargué principalmente del diseño gráfico, tanto digital como
+                                        offline (creación de catálogos, vallas publicitarias, folletos y material
+                                        impreso).
+                                        En paralelo, también desempeñé tareas de diseño de campañas de social ads,
+                                        gestión
+                                        de cuentas, community management, edición de vídeos y realización de sesiones
+                                        fotográficas.</p>
+                                </article>
+                            </div>
+                            <div class="About-artemisa">
+                                <!-- Papel con datos de puesto en Artemisa -->
+                                <article class="About-artemisaWork">
+                                    <h3 class="About-artemisaTitle">Artemisa</h3>
+                                    <p class="About-artemisaDate">[2020 - Presente]</p>
+                                    <p class="About-artemisaYears">6 años</p>
+                                </article>
+
+                                <!-- Papel con experiencia profesional en Artemisa -->
+                                <article class="About-artemisaDescription">
+                                    <h4 class="About-artemisaPosition">Diseñadora gráfica.</h4>
+                                    <p class="About-artemisaResponsability">Centré mi labor fundamentalmente en el
+                                        diseño
+                                        gráfico, encargándome de la creación de identidades visuales, campañas,
+                                        cartelería y
+                                        catálogos. Además, asumí responsabilidades clave en la organización de eventos y
+                                        la
+                                        gestión de la comunicación y redes sociales de la marca.</p>
+                                </article>
+                            </div>
+
                         </div>
 
                     </div>
+                </div>
+            </div>
+            <!-- Formación y evolución profesional -->
+            <div class="About-education">
+                <div class="About-educationContent">
+                    <!-- Imágenes de presentación personal -->
+                    <div class="About-educationPhoto">
+                        <img src="assets/ficha-personal.webp" alt="Ficha personal" class="About-educationFile"
+                            loading="lazy">
+                        <img src="assets/polaroid.webp" alt="Foto personal" class="About-educationPolaroid"
+                            loading="lazy">
+                    </div>
+                    <div class="About-educationContainer">
+                        <h2 class="About-educationTitle">Formación y evolución</h2>
+                    </div>
+                    <div class="About-educationStudy">
+                        <!-- Últimos estudios -->
+                        <section class="About-educationSectionBlack">
+                            <div class="About-educationSectionInfo">
+                                <h3 class="About-educationName">Máster avanzado en conceptualización (UX/UI) y diseño
+                                    web
+                                </h3>
+                                <h4 class="About-educationSchool">CEI: Escuela de Diseño y Marketing</h4>
+                                <p class="About-educationDate">[Actualidad]</p>
+                            </div>
+                            <p class="About-educationDescriptionBlack">Mi paso definitivo hacia la especialización,
+                                donde
+                                estoy profundizando en UX/UI, desarrollo web con WordPress y código, además del diseño
+                                digital avanzado.</p>
+                        </section>
+                        <!-- Segundos estudios -->
+                        <section class="About-educationSectionBlue">
+                            <div class="About-educationSectionInfo">
+                                <h3 class="About-educationName">Máster en Diseño Gráfico</h3>
+                                <h4 class="About-educationSchool">CEI: Escuela de Diseño y Marketing</h4>
+                                <p class="About-educationDate">[2023-2024]</p>
+                            </div>
+                            <p class="About-educationDescriptionBlue">Especialización técnica y creativa en producción
+                                gráfica, branding, maquetación editorial y diseño publicitario. Un año enfocado en
+                                exprimir
+                                al máximo la creatividad aplicada al diseño y dominar las herramientas del sector a
+                                nivel
+                                profesional.</p>
+                        </section>
+                        <!-- Primeros estudios -->
+                        <section class="About-educationSectionLight">
+                            <div class="About-educationSectionInfo">
+                                <h3 class="About-educationName">Grado en Publicidad y RRPP</h3>
+                                <h4 class="About-educationSchool">Universidad de Cádiz / UCA</h4>
+                                <p class="About-educationDate">[2019-2023]</p>
+                            </div>
+                            <p class="About-educationDescriptionLight">Formación universitaria con una sólida base
+                                estratégica en comunicación comercial, creación de campañas, psicología del consumidor,
+                                gestión de proyectos y organización de eventos.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
 
-                </div>
-            </div>
-        </div>
-        <!-- Formación y evolución profesional -->
-        <div class="About-education">
-            <div class="About-educationContent">
-                <!-- Imágenes de presentación personal -->
-                <div class="About-educationPhoto">
-                    <img src="assets/ficha-personal.webp" alt="Ficha personal" class="About-educationFile" loading="lazy">
-                    <img src="assets/polaroid.webp" alt="Foto personal" class="About-educationPolaroid" loading="lazy">
-                </div>
-                <div class="About-educationContainer">
-                    <h2 class="About-educationTitle">Formación y evolución</h2>
-                </div>
-                <div class="About-educationStudy">
-                    <!-- Últimos estudios -->
-                    <section class="About-educationSectionBlack">
-                        <div class="About-educationSectionInfo">
-                            <h3 class="About-educationName">Máster avanzado en conceptualización (UX/UI) y diseño web
-                            </h3>
-                            <h4 class="About-educationSchool">CEI: Escuela de Diseño y Marketing</h4>
-                            <p class="About-educationDate">[Actualidad]</p>
-                        </div>
-                        <p class="About-educationDescriptionBlack">Mi paso definitivo hacia la especialización, donde
-                            estoy profundizando en UX/UI, desarrollo web con WordPress y código, además del diseño
-                            digital avanzado.</p>
-                    </section>
-                    <!-- Segundos estudios -->
-                    <section class="About-educationSectionBlue">
-                        <div class="About-educationSectionInfo">
-                            <h3 class="About-educationName">Máster en Diseño Gráfico</h3>
-                            <h4 class="About-educationSchool">CEI: Escuela de Diseño y Marketing</h4>
-                            <p class="About-educationDate">[2023-2024]</p>
-                        </div>
-                        <p class="About-educationDescriptionBlue">Especialización técnica y creativa en producción
-                            gráfica, branding, maquetación editorial y diseño publicitario. Un año enfocado en exprimir
-                            al máximo la creatividad aplicada al diseño y dominar las herramientas del sector a nivel
-                            profesional.</p>
-                    </section>
-                    <!-- Primeros estudios -->
-                    <section class="About-educationSectionLight">
-                        <div class="About-educationSectionInfo">
-                            <h3 class="About-educationName">Grado en Publicidad y RRPP</h3>
-                            <h4 class="About-educationSchool">Universidad de Cádiz / UCA</h4>
-                            <p class="About-educationDate">[2019-2023]</p>
-                        </div>
-                        <p class="About-educationDescriptionLight">Formación universitaria con una sólida base
-                            estratégica en comunicación comercial, creación de campañas, psicología del consumidor,
-                            gestión de proyectos y organización de eventos.</p>
-                    </section>
-                </div>
-            </div>
-        </div>
-    </main>
+    <!-- Vista del menú -->
+    <div class="Menu-view">
+        <header class="Menu-header">
+            <nav class="Menu-nav">
+                <ul class="Menu-list">
+                    <li class="Menu-item">
+                        <a href="branding.html" class="Menu-link">Branding</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="web.html" class="Menu-link">Diseño web</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="editorial.html" class="Menu-link">Diseño editorial</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="produccion.html" class="Menu-link">Producción gráfica</a>
+                    </li>
+                    <li class="Menu-item">
+                        <a href="sobre-mi.html" class="Menu-link">Sobre mí</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
 
     <!-- Footer -->
     <footer class="Footer">
@@ -180,13 +238,16 @@
                 <!-- Enlaces perfiles profesionales -->
                 <ul class="Footer-socialList">
                     <li class="Footer-socialItem">
-                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
+                        <a href="mailto:alba.pareja.rio@gmail.com"
+                            class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" >Behance</a>
+                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank"
+                            rel="noopener noreferrer">Behance</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink"
+                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </li>
                 </ul>
             </div>
