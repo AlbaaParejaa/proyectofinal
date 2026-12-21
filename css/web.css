@@ -123,9 +123,9 @@ button , label{
 }
 
 .Web-heading{
-    color: var(--p);
     font-size: var(--t-h1);
     font-family: var(--font-primary);
+    color: var(--p);
     text-align: right;
     text-transform: uppercase;
 }
@@ -143,9 +143,9 @@ button , label{
 }
 
 .Web-title{
-    color: var(--p);
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
+    color: var(--p);
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);

@@ -122,9 +122,10 @@ button , label{
 
 .Home-nav{
     width: 60%;
-    color: var(--background-light);
+
     font-size: var(--t-h1);
     font-family: var(--font-primary);
+    color: var(--background-light);
 
     display: flex;
     flex-flow:column nowrap;
@@ -208,11 +209,6 @@ button , label{
     display: flex;
     flex-flow: column nowrap;
     justify-content: space-between;
-}
-
-.Home-main{
-    display: flex;
-    flex-flow: column nowrap;
     gap:5rem;
 }
 .Home-intro{
@@ -227,18 +223,18 @@ button , label{
 }
 
 .Home-title{
-    color: var(--p);
     font-size: var(--t-h2);
     font-family: var(--font-primary);
+    color: var(--p);
     text-align: end;
 }
 
 .Home-description{
     width: 70%;
 
-    color: var(--p);
     font-size: var(--t-text);
     font-family: var(--font-primary);
+    color: var(--p);
     text-align: end;
     line-height:1.2;
 }
@@ -266,8 +262,8 @@ button , label{
     width: 70%;
     margin: 0 0 0 1.25rem;
 
-    color: var(--p);
     font-family: var(--font-primary);
+    color: var(--p);
 
     display: flex;
     flex-flow: column nowrap;

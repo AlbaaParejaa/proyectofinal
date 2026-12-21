@@ -127,9 +127,10 @@ button , label{
     padding: var(--p-pd);
 
     background-color: var(--background-light);
-    color: var(--p);
+
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
+    color: var(--p);
     line-height:1.2;
 
     display: flex;
@@ -142,9 +143,9 @@ button , label{
     width: 40%;
     margin: 0 1.25rem 0 0;
 
-    color: var(--p);
     font-size: var(--t-text);
     font-family: var(--font-primary);  
+    color: var(--p);
 
     display: flex;
     flex-flow: column nowrap;
@@ -241,9 +242,9 @@ button , label{
 .About-education{
     width: 100%;
 
-    color: var(--p);
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
+    color: var(--p);
 }
 
 .About-educationContainer{
@@ -261,9 +262,9 @@ button , label{
 .About-educationTitle{
     background-color: var(--background-dark);
 
-    color: var(--background-light);
     font-size: var(--t-h2);
     font-family: var(--font-primary);
+    color: var(--background-light);
     text-transform: uppercase;
 }
 .About-educationContent{
@@ -297,7 +298,6 @@ button , label{
     position:absolute;
     top: 40vh;
     left: 14vw;
-    z-index: 0;
     z-index: 1;
 }
 
@@ -362,9 +362,10 @@ button , label{
 
 .About-educationName{
     width: 70%;
+
+    font-size: var(--t-h3);
     line-height:1.5;
     text-transform: uppercase;
-    font-size: var(--t-h3);
 }
 
 .About-educationSchool{

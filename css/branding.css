@@ -166,6 +166,7 @@ button , label{
 
 .Branding-projectImg{
     width: 100%;
+    
     display: block;
 
     transition: transform 0.4s ease;
@@ -189,12 +190,10 @@ button , label{
     font-family: var(--font-primary);
     font-size: var(--t-text);
 
-    display: flex;
+    display: none;
     flex-flow: column nowrap;
     justify-content: center;
     gap: 5rem;
-
-    display: none;
 }
 .Branding-content.is-visible{
     display: flex;
@@ -246,12 +245,12 @@ button , label{
     gap:5rem;
 }
 .Branding-cdlBookmark{
+    font-size: var(--t-p-s);
+
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: end;
-
-    font-size: var(--t-p-s);
 }
 .Branding-cdlBookmarkDescription{
     width: 40%;
