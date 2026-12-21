@@ -151,6 +151,11 @@ button , label{
     gap: 5rem;
 }
 
+.About-heading{
+    font-size: var(--t-h2);
+    text-transform: uppercase;
+}
+
 .About-career{
     width: 22%;
 
