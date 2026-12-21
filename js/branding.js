@@ -1,30 +1,45 @@
-'use strict'
+'use strict';
 
-// Selección de contenidos
-const brandingProject = document.querySelectorAll(`.Branding-project`)
-const brandingContent = document.querySelectorAll(`.Branding-content`)
+(() => {
 
-// Abrir o cerrar el contenido
-const handleProjectClick = (i) => {
+    // Selección de contenidos
+    const brandingProject = document.querySelectorAll(`.Branding-project`)
+    const brandingContent = document.querySelectorAll(`.Branding-content`)
 
-    const content = brandingContent[i]
+    // Abrir o cerrar el contenido
+    const handleProjectClick = (i) => {
 
-    const isOpen = content.classList.contains('is-visible')
+        const content = brandingContent[i]
+        const project = brandingProject[i]
 
-    // Cerrar proyecto antes de abrir
-    brandingContent.forEach((item) => {
-        item.classList.remove('is-visible')
+        const isOpen = content.classList.contains('is-visible')
+
+        // Cerrar proyecto antes de abrir
+        brandingContent.forEach((item) => {
+            item.classList.remove('is-visible')
+        })
+
+        brandingProject.forEach((item) => {
+        item.classList.remove('is-active')
+        })
+
+        if (!isOpen) {
+
+            content.classList.add('is-visible')
+            project.classList.add('is-active')
+            // Desplaza al contenido abierto
+            content.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        }
+    }
+
+    // Gestionar el clic de cada proyecto
+    const handleClick = (i) => {
+        handleProjectClick(i)
+    }
+
+    // Clic a cada proyecto
+    brandingProject.forEach((project, i) => {
+        project.addEventListener('click', () => handleClick(i))
     })
 
-    if (!isOpen) {
-
-        content.classList.add('is-visible')
-        // Desplaza al contenido abierto
-        content.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    }
-}
-// Clic a cada proyecto
-brandingProject.forEach((project, i) => {
-
-    project.addEventListener('click', () => handleProjectClick(i))
-})
+})()
