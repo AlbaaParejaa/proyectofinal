@@ -372,7 +372,151 @@ button , label{
     line-height:1.5;
 }
 
+/* Formulario */
+.About-contact{
+    width: 100%;
+    min-height: 50vh;
+    padding: var(--p-pd);
+    background-color: var(--background-dark);
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: start;
+    gap: 5rem;
+}
+
+/* ¿Hablamos? */
+.About-contactInfo{
+    width: 35%;
+    color: var(--background-light);
+    font-family: var(--font-primary);
+}
+
+.About-contactTitle{
+    font-size: var(--t-h1);
+    text-transform: uppercase;
+}
+
+.About-contactDescription{
+    font-size: var(--t-p-s);
+    line-height: 1.7;
+}
+
+/* Papel del formulario */
+.About-contactPaper{
+    width: 65%;
+    position: relative;
+}
+.About-contactImage{
+    width: 90%;
+
+    display: block;
+    margin-left: auto;
+}
+.About-form{
+    width: 90%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    font-family: var(--font-primary);
+}
+
+.About-formName{
+    width: 70%;
+
+    position: absolute;
+    top: 32%;
+    left: 20%;
+}
+
+.About-formEmail{
+    width: 58%;
+
+    position: absolute;
+    top: 41%;
+    left: 32%;
+}
+
+.About-formMessage{
+    width: 69%;
+    height: 34%;
+
+    position: absolute;
+    top: 50%;
+    left: 21%;
+}
+
+.About-formName label{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.About-formEmail label{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.About-formMessage label{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.About-formName input{
+    width: 100%;
+    padding: 0.2rem;
+    background-color: transparent;
+    border: none;
+    color: var(--background-dark);
+    font-family: var(--font-primary);
+    font-size: var(--t-p-s);
+    outline: none;
+}
+.About-formEmail input{
+    width: 100%;
+    padding: 0.2rem;
+    background-color: transparent;
+    border: none;
+    color: var(--background-dark);
+    font-family: var(--font-primary);
+    font-size: var(--t-p-s);
+    outline: none;
+}
+.About-formMessage textarea{
+    width: 100%;
+    padding: 0.2rem;
+    background-color: transparent;
+    border: none;
+    color: var(--background-dark);
+    font-family: var(--font-primary);
+    font-size: var(--t-p-s);
+    outline: none;
+}
+
+.About-formMessage textarea{
+    height: 100%;
+    resize: none;
+}
+
+/* Botón */
+.About-formButton{
+    position: absolute;
+    right: 10%;
+    bottom: 2.5%;
+}
+
 /* Diseño responsive */
+
+@media(max-width:2500px) {
+.About-contact{
+    min-height: 60vh;
+}
+}
 @media(max-width:2177px) {
     .About-educationSectionBlack{
     padding-left: 40%;
@@ -387,6 +531,7 @@ button , label{
 }
 }
 
+
 @media(max-width:1819px) {
 .About-educationSectionBlack{
     padding-left: 45%;
@@ -400,6 +545,14 @@ button , label{
     padding-left: 45%;
 }
 .About-educationName{
+    width: 100%;
+}
+}
+@media(max-width:1680px) {
+.About-contactImage{
+    width: 100%;
+}
+.About-form{
     width: 100%;
 }
 }
@@ -434,7 +587,6 @@ button , label{
     grid-template-columns: 1fr;
     padding-left: 50%;
     gap: 3rem;
-
 }
 
 .About-educationSectionBlue{
@@ -451,7 +603,24 @@ button , label{
     grid-template-columns: 1fr;
     gap: 3rem;
 }
+.About-contact{
+    flex-flow: column nowrap;
+    align-items: start;
 }
+.About-contactInfo{
+    width: 60%;
+}
+.About-contactPaper{
+    width: 100%;
+}
+.About-formName{
+    top: 33%;
+}
+.About-formEmail{
+    top: 42%;
+}
+}
+
 @media(max-width:1332px) {
 
 .About-educationContent{
@@ -462,7 +631,7 @@ button , label{
 }
 .About-educationPhoto{
     background-color: var(--background-dark);
-    min-height: 90vh;
+    min-height: 85vh;
     display: flex;
 }
 
@@ -506,6 +675,28 @@ button , label{
 }
 }
 
+@media(max-width:900px) {
+    
+.About-contact{
+    justify-content: center;
+    min-height: 70vh;
+    gap: 3rem;
+}
+.About-contactInfo{
+    width: 70%;
+}
+.About-formButton{
+    right: 0%;
+    bottom: -20%;
+}
+.About-formName{
+    top: 32%;
+}
+.About-formEmail{
+    top: 41%;
+}
+
+}
 @media(max-width:768px) {
 .About-intro{
     gap:3rem;
@@ -540,7 +731,6 @@ button , label{
 
     text-align: right;
 }
-
 .About-educationPhoto{
     min-height: 85vh;
 }
@@ -550,15 +740,39 @@ button , label{
     top: 9vh;
     left: 20vw;
 }
-
 .About-educationPolaroid{
     max-width: 50%;
 
     top: 33vh;
     left:34vw;
 }
+.About-educationSectionBlack{
+    min-height: 25vh;
 }
 
+.About-educationSectionBlue{
+    min-height: 25vh;
+}
+
+.About-educationSectionLight{
+    min-height: 25vh;
+}
+}
+@media(max-width:620px) {
+    
+.About-contactInfo{
+    width: 100%;
+}
+.About-formButton{
+    bottom: -30%;
+}
+.About-formName{
+    top: 31%;
+}
+.About-formEmail{
+    top: 40%;
+}
+}
 @media(max-width:480px) {
 .About-intro {
     width: 100%;
@@ -591,5 +805,14 @@ button , label{
 }
 .About-educationPolaroid{
     top: 24vh;
+}
+.About-contact{
+    min-height: 60vh;
+}
+.About-formName{
+    top: 30%;
+}
+.About-formEmail{
+    top: 39%;
 }
 }

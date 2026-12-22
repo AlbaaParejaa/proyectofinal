@@ -137,6 +137,8 @@ button , label{
     position: relative;
 
     border-radius: 1.125rem 1.125rem 0 0;
+
+    transition: transform 0.3s ease;
 }
 .Header-tabMenu{
     width: 12.8rem;
@@ -155,6 +157,8 @@ button , label{
     position: relative;
 
     border-radius: 1.125rem 1.125rem 0 0;
+
+    transition: transform 0.3s ease;
 }
 
 .Header-tabProjects{
@@ -166,6 +170,15 @@ button , label{
     background-color: var(--background-dark);
     color: var(--background-light);
 }
+
+.Header-tabMenu:hover{
+    transform: scale(1.03);
+}
+
+.Header-tabProjects:hover{
+    transform: scale(1.03);
+}
+
 
 .Header-tabProjects.is-active{
     z-index: 1;
