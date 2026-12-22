@@ -7,6 +7,7 @@
     --background-light:#EBE9E1;
     --background-dark:#222222;
     --p:#5A5A5A;
+    --color-paper:rgba(214, 213, 213, 85%);
 
     /* Tipografía Principal*/
     --font-primary: 'DM Sans', sans-serif;
@@ -175,7 +176,7 @@ button , label{
     min-height: 80vh;
     padding: 3.125rem;
 
-    background-color:rgba(214, 213, 213,85%);
+    background-color:var(--color-paper);
     backdrop-filter: blur(2px);
     
     display: flex;
@@ -805,9 +806,17 @@ button , label{
 .About-educationSectionLight{
     min-height: 25vh;
 }
+.About-contact{
+    min-height: 80vh;
+}
+}
+
+@media(max-width:655px) {
+.About-educationPhoto {
+    min-height: 70vh;
+}
 }
 @media(max-width:620px) {
-    
 .About-contactInfo{
     width: 100%;
 }
@@ -819,6 +828,9 @@ button , label{
 }
 .About-formEmail{
     top: 40%;
+}
+.About-contact{
+    min-height: 70vh;
 }
 }
 @media(max-width:480px) {
@@ -846,7 +858,7 @@ button , label{
     width: 100%;
 }   
 .About-educationPhoto{
-    min-height: 70vh;
+    min-height: 60vh;
 }
 .About-educationPolaroid{
     top: 24vh;
