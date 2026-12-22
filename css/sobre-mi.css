@@ -123,7 +123,7 @@ button , label{
 
 .About-content{
     width: 100%;
-    min-height: 100vh;
+    min-height: 150vh;
     padding: var(--p-pd);
 
     background-color: var(--background-light);
@@ -424,27 +424,27 @@ button , label{
 }
 
 .About-formName{
-    width: 70%;
+    width: 69%;
 
     position: absolute;
-    top: 32%;
-    left: 20%;
+    top: 33%;
+    left: 21%;
 }
 
 .About-formEmail{
     width: 58%;
 
     position: absolute;
-    top: 41%;
+    top: 42%;
     left: 32%;
 }
 
 .About-formMessage{
     width: 69%;
-    height: 34%;
+    height: 32%;
 
     position: absolute;
-    top: 50%;
+    top: 51%;
     left: 21%;
 }
 
@@ -497,6 +497,18 @@ button , label{
     font-size: var(--t-p-s);
     outline: none;
 }
+.About-formName input:focus-visible{
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+.About-formEmail input:focus-visible{
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+.About-formMessage textarea:focus-visible{
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
 
 .About-formMessage textarea{
     height: 100%;
@@ -517,8 +529,8 @@ button , label{
     min-height: 60vh;
 }
 }
-@media(max-width:2177px) {
-    .About-educationSectionBlack{
+@media(max-width:2200px) {
+.About-educationSectionBlack{
     padding-left: 40%;
 }
 
@@ -559,6 +571,7 @@ button , label{
 @media(max-width:1548px) {
     
 .About-content {   
+    min-height: 150vh;
     display: flex;
     flex-flow: column nowrap;
     gap: 5rem;
@@ -570,7 +583,7 @@ button , label{
 
 .About-career {
     width: 100%;
-    min-height: 100vh;
+    min-height: 130vh;
 }
 .About-background{
     display: none;
@@ -695,7 +708,18 @@ button , label{
 .About-formEmail{
     top: 41%;
 }
-
+.About-formName input:focus-visible{
+    outline: 1px solid var(--color-primary);
+    outline-offset: -2px;
+}
+.About-formEmail input:focus-visible{
+    outline: 1px solid var(--color-primary);
+    outline-offset: -2px;
+}
+.About-formMessage textarea:focus-visible{
+    outline: 1px solid var(--color-primary);
+    outline-offset: -2px;
+}
 }
 @media(max-width:768px) {
 .About-intro{

@@ -281,8 +281,6 @@ button , label{
 .Home-aboutPhoto{
     width: 25%;
     min-height: 17vw;
-
-    background-color:rgba(214, 213, 213,50%);
 }
 
 /* Diseño responsive */

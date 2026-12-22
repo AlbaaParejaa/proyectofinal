@@ -42,8 +42,8 @@
 <body>
     <!-- Navegación de carpetas -->
     <nav class="Header-nav">
-        <button class="Header-tabProjects is-active" type="button">sobre mí</button>
-        <button class="Header-tabMenu" type="button">menú</button>
+        <button class="Header-tabProjects is-active" type="button" title="Ver proyectos">proyectos</button>
+        <button class="Header-tabMenu" type="button"title="Abrir menú de navegación">menú</button>
     </nav>
 
     <!-- Vista de proyectos -->
@@ -52,7 +52,7 @@
         <!-- Vista de Sobre mí-->
         <header class="About-header">
             <nav class="About-nav">
-                <a href="index.html" class="Button">Home</a>
+                <a href="index.html" class="Button" title="Volver a la página de inicio">Home</a>
             </nav>
         </header>
 
@@ -203,36 +203,36 @@
                 </div>
             </div>
         </main>
+
+        <!-- Formulario contacto -->
+        <section class="About-contact">
+            <!-- Presentación -->
+            <div class="About-contactInfo">
+                <h2 class="About-contactTitle">Hablemos</h2>
+                <p class="About-contactDescription"> Si tienes alguna pregunta, quieres conocer más sobre mi trabajo o simplemente te apetece ponerte en contacto conmigo, estaré encantada de leerte.</p>
+            </div>
+            <!-- Formulario -->
+            <div class="About-contactPaper">
+                <img class="About-contactImage" src="assets/formulario.webp" alt="">
+                <form class="About-form" method="post">
+                    <div class="About-formName">
+                        <label for="contact-name">Nombre</label>
+                        <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="About-formEmail">
+                        <label for="contact-email">Correo electrónico</label>
+                        <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="About-formMessage">
+                        <label for="contact-message">Mensaje</label>
+                        <textarea id="contact-message" name="message" required></textarea>
+                    </div>
+
+                    <button class="Button About-formButton" type="submit"title="Enviar formulario">Enviar</button>
+                </form>
+            </div>
+        </section>
     </div>
-
-    <!-- Formulario contacto -->
-    <section class="About-contact">
-        <!-- Presentación -->
-        <div class="About-contactInfo">
-            <h2 class="About-contactTitle">Hablemos</h2>
-            <p class="About-contactDescription"> Si tienes alguna pregunta, quieres conocer más sobre mi trabajo o simplemente te apetece ponerte en contacto conmigo, estaré encantada de leerte.</p>
-        </div>
-        <!-- Formulario -->
-        <div class="About-contactPaper">
-            <img class="About-contactImage" src="assets/formulario.webp" alt="">
-            <form class="About-form" method="post">
-                <div class="About-formName">
-                    <label for="contact-name">Nombre</label>
-                    <input type="text" id="contact-name" name="name" autocomplete="name" required>
-                </div>
-                <div class="About-formEmail">
-                    <label for="contact-email">Correo electrónico</label>
-                    <input type="email" id="contact-email" name="email" autocomplete="email" required>
-                </div>
-                <div class="About-formMessage">
-                    <label for="contact-message">Mensaje</label>
-                    <textarea id="contact-message" name="message" required></textarea>
-                </div>
-
-                <button class="Button About-formButton" type="submit">Enviar</button>
-            </form>
-        </div>
-    </section>
 
     <!-- Vista del menú -->
     <div class="Menu-view">
@@ -240,19 +240,19 @@
             <nav class="Menu-nav">
                 <ul class="Menu-list">
                     <li class="Menu-item">
-                        <a href="branding.html" class="Menu-link">Branding</a>
+                        <a href="branding.html" class="Menu-link" title="Ver proyectos de branding">Branding</a>
                     </li>
                     <li class="Menu-item">
-                        <a href="web.html" class="Menu-link">Diseño web</a>
+                        <a href="web.html" class="Menu-link" title="Ver proyectos de diseño web">Diseño web</a>
                     </li>
                     <li class="Menu-item">
-                        <a href="editorial.html" class="Menu-link">Diseño editorial</a>
+                        <a href="editorial.html" class="Menu-link" title="Ver proyectos de diseño editorial">Diseño editorial</a>
                     </li>
                     <li class="Menu-item">
-                        <a href="produccion.html" class="Menu-link">Producción gráfica</a>
+                        <a href="produccion.html" class="Menu-link" title="Ver proyectos de producción gráfica">Producción gráfica</a>
                     </li>
                     <li class="Menu-item">
-                        <a href="sobre-mi.html" class="Menu-link">Sobre mí</a>
+                        <a href="sobre-mi.html" class="Menu-link" title="Conocer más sobre mí">Sobre mí</a>
                     </li>
                 </ul>
             </nav>
@@ -270,20 +270,17 @@
                 <!-- Enlaces perfiles profesionales -->
                 <ul class="Footer-socialList">
                     <li class="Footer-socialItem">
-                        <a href="mailto:alba.pareja.rio@gmail.com"
-                            class="Footer-socialLink">alba.pareja.rio@gmail.com</a>
+                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink" title="Enviar un correo electrónico a Alba Pareja">alba.pareja.rio@gmail.com</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank"
-                            rel="noopener noreferrer">Behance</a>
+                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" title="Visitar el perfil de Alba Pareja en Behance">Behance</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink"
-                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" title="Visitar el perfil de Alba Pareja en LinkedIn">LinkedIn</a>
                     </li>
                 </ul>
             </div>
-            <a href="index.html" class="Footer-logoLink">
+            <a href="index.html" class="Footer-logoLink" title="Volver a la página de inicio">
                 <img src="assets/logo-personal.svg" alt="Logo Alba Pareja" class="Footer-logo">
             </a>
         </div>
