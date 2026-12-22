@@ -6,12 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artefinalización | Alba Pareja</title>
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/produccion.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="js/header.js" defer></script>
     <script src="js/index.js" defer></script>
 
     <!-- Tipografía usada -->
@@ -43,78 +41,44 @@
 </head>
 
 <body>
-    <!-- Navegación de carpetas -->
-    <nav class="Header-nav">
-        <button class="Header-tabProjects is-active" type="button" title="Ver proyectos">proyectos</button>
-        <button class="Header-tabMenu" type="button"title="Abrir menú de navegación">menú</button>
-    </nav>
+    <!-- Vista de producción- -->
+    <header class="Produccion-header">
+        <nav class="Produccion-nav">
+            <a href="index.html" class="Button" title="Volver a la página de inicio">Home</a>
+        </nav>
+        <h1 class="Produccion-heading">producción gráfica</h1>
+    </header>
 
-    <!-- Vista de proyectos -->
-    <div class="Produccion-view is-active">
+    <!-- Proyectos -->
+    <main class="Produccion-main">
+        <div class="Produccion-title">
+            <!-- Primer proyecto -->
+            <article class="Produccion-project">
+                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                <picture class="Produccion-projectImage">
+                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                </picture>
+            </article>
+            <!-- Segundo proyecto -->
+            <article class="Produccion-project">
+                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                <picture class="Produccion-projectImage">
+                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                </picture>
+            </article>
+            <!-- Tercer proyecto -->
+            <article class="Produccion-project">
+                <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
+                <p class="Produccion-projectCategory">Categorías que ocupa</p>
+                <picture class="Produccion-projectImage">
+                    <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
+                </picture>
+            </article>
+        </div>
+    </main>
 
-        <!-- Vista de producción- -->
-        <header class="Produccion-header">
-            <nav class="Produccion-nav">
-                <a href="index.html" class="Button" title="Volver a la página de inicio">Home</a>
-            </nav>
-            <h1 class="Produccion-heading">producción gráfica</h1>
-        </header>
-
-        <!-- Proyectos -->
-        <main class="Produccion-main">
-            <div class="Produccion-title">
-                <!-- Primer proyecto -->
-                <article class="Produccion-project">
-                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                    <div class="Produccion-projectImage">
-                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                    </div>
-                </article>
-                <!-- Segundo proyecto -->
-                <article class="Produccion-project">
-                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                    <div class="Produccion-projectImage">
-                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                    </div>
-                </article>
-                <!-- Tercer proyecto -->
-                <article class="Produccion-project">
-                    <h2 class="Produccion-projectTitle">Nombre proyecto</h2>
-                    <p class="Produccion-projectCategory">Categorías que ocupa</p>
-                    <div class="Produccion-projectImage">
-                        <img src="#" alt="Información imagen" class="Produccion-projectImg" loading="lazy">
-                    </div>
-                </article>
-            </div>
-        </main>
-    </div>
-
-    <!-- Vista del menú -->
-    <div class="Menu-view">
-        <header class="Menu-header">
-            <nav class="Menu-nav">
-                <ul class="Menu-list">
-                    <li class="Menu-item">
-                        <a href="branding.html" class="Menu-link" title="Ver proyectos de branding">Branding</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="web.html" class="Menu-link" title="Ver proyectos de diseño web">Diseño web</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="editorial.html" class="Menu-link" title="Ver proyectos de diseño editorial">Diseño editorial</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="produccion.html" class="Menu-link" title="Ver proyectos de producción gráfica">Producción gráfica</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="sobre-mi.html" class="Menu-link" title="Conocer más sobre mí">Sobre mí</a>
-                    </li>
-                </ul>
-            </nav>
-        </header>
-    </div>
     <!-- Footer -->
     <footer class="Footer">
         <div class="Footer-contact">
@@ -124,13 +88,17 @@
                 <!-- Enlaces perfiles profesionales -->
                 <ul class="Footer-socialList">
                     <li class="Footer-socialItem">
-                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink" title="Enviar un correo electrónico a Alba Pareja">alba.pareja.rio@gmail.com</a>
+                        <a href="mailto:alba.pareja.rio@gmail.com" class="Footer-socialLink"
+                            title="Enviar un correo electrónico a Alba Pareja">alba.pareja.rio@gmail.com</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" title="Visitar el perfil de Alba Pareja en Behance">Behance</a>
+                        <a href="https://www.behance.net/albaparejadelro" class="Footer-socialLink" target="_blank"
+                            rel="noopener noreferrer" title="Visitar el perfil de Alba Pareja en Behance">Behance</a>
                     </li>
                     <li class="Footer-socialItem">
-                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink" target="_blank" rel="noopener noreferrer" title="Visitar el perfil de Alba Pareja en LinkedIn">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/alba-pareja-del-río-621304257" class="Footer-socialLink"
+                            target="_blank" rel="noopener noreferrer"
+                            title="Visitar el perfil de Alba Pareja en LinkedIn">LinkedIn</a>
                     </li>
                 </ul>
             </div>

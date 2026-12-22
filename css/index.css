@@ -12,12 +12,12 @@
     --font-primary: 'DM Sans', sans-serif;
 
     /* Tipografía Fluida */
-    --t-menu:clamp(18px, 2vw, 36px);
-    --t-text:clamp(18px, 2.5vw, 35px);
-    --t-p-s:clamp(14px, 1.5vw, 20px);
-    --t-h1:clamp(40px, 6.5vw, 105px);
-    --t-h2:clamp(24px, 3.5vw, 45px);
-    --t-h3:clamp(20px, 2.5vw, 30px);
+    --t-menu: clamp(1.125rem, 2vw, 2.25rem);
+    --t-text: clamp(1.125rem, 2.5vw, 2.1875rem);
+    --t-p-s: clamp(0.875rem, 1.5vw, 1.25rem);
+    --t-h1: clamp(2.5rem, 8vw, 7.5rem);
+    --t-h2: clamp(1.5rem, 3.5vw, 2.8125rem);
+    --t-h3: clamp(1.25rem, 2.5vw, 1.875rem);
    
     /* Padding */
     --p-pd: 6.25rem;
@@ -38,7 +38,7 @@
     /* Padding Personalizado*/
 @media(max-width: 1749px) {
     :root {
-        --t-h1: clamp(40px, 7vw, 100px);
+        --t-h1: clamp(2.5rem, 7vw, 6.25rem);
     }
 }
 

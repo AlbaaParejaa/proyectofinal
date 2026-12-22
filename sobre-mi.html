@@ -6,12 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre mí|Alba Pareja</title>
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/sobre-mi.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="js/header.js" defer></script>
     <script src="js/index.js" defer></script>
 
     <!-- Tipografía usada -->
@@ -40,15 +38,6 @@
 </head>
 
 <body>
-    <!-- Navegación de carpetas -->
-    <nav class="Header-nav">
-        <button class="Header-tabProjects is-active" type="button" title="Ver proyectos">proyectos</button>
-        <button class="Header-tabMenu" type="button"title="Abrir menú de navegación">menú</button>
-    </nav>
-
-    <!-- Vista de proyectos -->
-    <div class="About-view is-active">
-
         <!-- Vista de Sobre mí-->
         <header class="About-header">
             <nav class="About-nav">
@@ -151,10 +140,14 @@
                 <div class="About-educationContent">
                     <!-- Imágenes de presentación personal -->
                     <div class="About-educationPhoto">
-                        <img src="assets/ficha-personal.webp" alt="Ficha personal" class="About-educationFile"
+                        <picture class="About-educationImg">
+                            <img src="assets/ficha-personal.webp" alt="Ficha personal" class="About-educationFile"
                             loading="lazy">
-                        <img src="assets/polaroid.webp" alt="Foto personal" class="About-educationPolaroid"
+                        </picture>
+                        <picture class="About-educationImg">
+                            <img src="assets/polaroid.webp" alt="Foto personal" class="About-educationPolaroid"
                             loading="lazy">
+                        </picture>
                     </div>
                     <div class="About-educationContainer">
                         <h2 class="About-educationTitle">Formación y evolución</h2>
@@ -213,8 +206,10 @@
             </div>
             <!-- Formulario -->
             <div class="About-contactPaper">
-                <img class="About-contactImage" src="assets/formulario.webp" alt="">
-                <form class="About-form" method="post">
+                <picture class="About-contactPicture">
+                    <img class="About-contactImage" src="assets/formulario.webp" alt="Diseño papel para fondo de formulario">
+                </picture>
+                <form class="About-form" action="#" method="post">
                     <div class="About-formName">
                         <label for="contact-name">Nombre</label>
                         <input type="text" id="contact-name" name="name" autocomplete="name" required>
@@ -232,34 +227,6 @@
                 </form>
             </div>
         </section>
-    </div>
-
-    <!-- Vista del menú -->
-    <div class="Menu-view">
-        <header class="Menu-header">
-            <nav class="Menu-nav">
-                <ul class="Menu-list">
-                    <li class="Menu-item">
-                        <a href="branding.html" class="Menu-link" title="Ver proyectos de branding">Branding</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="web.html" class="Menu-link" title="Ver proyectos de diseño web">Diseño web</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="editorial.html" class="Menu-link" title="Ver proyectos de diseño editorial">Diseño editorial</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="produccion.html" class="Menu-link" title="Ver proyectos de producción gráfica">Producción gráfica</a>
-                    </li>
-                    <li class="Menu-item">
-                        <a href="sobre-mi.html" class="Menu-link" title="Conocer más sobre mí">Sobre mí</a>
-                    </li>
-                </ul>
-            </nav>
-        </header>
-    </div>
-
-
 
     <!-- Footer -->
     <footer class="Footer">
