@@ -572,28 +572,33 @@ button , label{
 @media(max-width:1548px) {
     
 .About-content {   
-    min-height: 150vh;
+    min-height: 100vh;
+    padding-top: 2rem;
+
     display: flex;
     flex-flow: column nowrap;
     gap: 5rem;
 }
 .About-intro {
-    width: 80%;
+    width: 100%;
     margin: 0;
 }
 
 .About-career {
     width: 100%;
-    min-height: 130vh;
+    min-height: 90vh;
 }
 .About-background{
     display: none;
 }
 
 .About-paper {
+    width: 47rem;
     max-width: 100%;
     top: 0;
-    right: 0;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%) rotate(5deg);
 }
 .About-educationSectionBlack{
     text-align: right;
@@ -640,12 +645,15 @@ button , label{
 .About-educationContent{
     width: 100%;
     margin:0;
+
     display: flex;
     flex-flow: column nowrap;
 }
 .About-educationPhoto{
-    background-color: var(--background-dark);
     min-height: 85vh;
+
+    background-color: var(--background-dark);
+
     display: flex;
 }
 
@@ -654,8 +662,8 @@ button , label{
     left: 7.5vw;
 }
 .About-educationFile:hover {
-    transform: rotate(-5deg);
     top: 9vh;
+    transform: rotate(-5deg);
 }
 
 .About-educationPolaroid{
@@ -725,6 +733,21 @@ button , label{
 @media(max-width:768px) {
 .About-intro{
     gap:3rem;
+}
+.About-career {
+    min-height: 60vh;
+}
+.About-paper {
+    width: 100%;
+    max-width: 100%;
+    padding: 2rem;
+
+    position: relative;
+    top: 0;
+    left: 0;
+    right: auto;
+    transform: rotate(5deg);
+    gap: 3rem;
 }
 .About-jobs{
     gap:3rem;
@@ -800,14 +823,11 @@ button , label{
 }
 @media(max-width:480px) {
 .About-intro {
-    width: 100%;
     margin: 0;
 }
 .About-paper {
-    width: 100%;
-    max-width: 100%;
-    position:relative;
-    transform: rotate(0deg);
+    transform: none;
+    gap: 2rem;
 }
 .About-wake{
     display: flex;
