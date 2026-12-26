@@ -244,6 +244,53 @@ button , label{
     gap:5rem;
 }
 
+.Editorial-cinemaVideo{
+    width: 100%;
+    font-size: var(--t-p-s);
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: end;
+    gap: 3rem;
+}
+.Editorial-cinemaVideoDescription{
+    width: 40%;
+}
+.Editorial-cinemaVideoGift {
+    width: 60%;
+}
+.Editorial-cinemaPages {
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 2rem;
+}
+
+.Editorial-picturePage {
+    width: 50%;
+}
+
+.Editorial-cinemaPageImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.Editorial-cinemaMockup{
+    width: 100%;
+    font-size: var(--t-p-s);
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: end;
+    gap: 3rem;
+}
+.Editorial-cinemaMockupDescription{
+    width: 50%;
+}
+
 /* Diseño responsive */
 @media(max-width:1024px) {
 .Editorial-info{
@@ -269,6 +316,41 @@ button , label{
     grid-template-columns: repeat(3 , 1fr) ;
 
     position: relative;
+}
+}
+
+@media(max-width:740px) {
+
+.Editorial-cinemaVideo{
+    flex-flow: column-reverse nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.Editorial-cinemaVideoDescription{
+    width: 100%;
+}
+.Editorial-cinemaVideoGift {
+    width: 100%;
+}
+.Editorial-cinemaPages {
+    flex-flow: column nowrap;
+}
+
+.Editorial-picturePage {
+    width: 100%;
+}
+
+.Editorial-cinemaPageImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.Editorial-cinemaMockup{
+    flex-flow: column nowrap;
+    align-items: center;
+}
+.Editorial-cinemaMockupDescription{
+    width: 100%;
 }
 }
 @media(max-width:768px) {
