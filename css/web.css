@@ -245,7 +245,14 @@ button , label{
     justify-content: center;
     gap:5rem;
 }
+.Web-imageTitle{
+    margin-bottom: 3rem;
 
+    color: var(--background-light);
+    font-family: var(--font-primary);
+    font-size: var(--t-h3);
+    text-transform: uppercase;
+}
 @media(max-width:1024px) {
 
 .Web-info{
