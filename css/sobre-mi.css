@@ -284,6 +284,8 @@ button , label{
     top: 10vh;
     left: 5vw;
     z-index: 0;
+
+    transition: all .5s ease;
 }
 
 .About-educationFile:hover {
@@ -301,6 +303,8 @@ button , label{
     top: 40vh;
     left: 14vw;
     z-index: 1;
+
+    transition: all .5s ease;
 }
 
 .About-educationPolaroid:hover {

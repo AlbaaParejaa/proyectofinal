@@ -131,12 +131,16 @@ button , label{
     flex-flow:column nowrap;
     align-items: start;
 }
-.Home-menu{
-    transition: font-size 1s ease;
+
+.Home-menuItem {
+    transition: all 0.4s ease;
 }
-.Home-menuItem:hover{
+
+.Home-menuItem:hover {
     color: var(--color-primary);
+    translate: 2rem;
 }
+
 
 .Home-gallery{
     width: 40%;
@@ -177,6 +181,7 @@ button , label{
     right: 14vw;
     transform: rotate(-5deg);
     z-index: 1;
+    transition: all .5s ease;
 }
 
 .Home-imgPhoto:hover {
@@ -193,6 +198,7 @@ button , label{
     right: 2vw;
     transform: rotate(5deg);
     z-index: 2;
+    transition: all .5s ease;
 }
 .Home-imgPaper:hover {
     top: -3vh;
