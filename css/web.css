@@ -123,9 +123,9 @@ button , label{
 }
 
 .Web-heading{
+    color: var(--p);
     font-size: var(--t-h1);
     font-family: var(--font-primary);
-    color: var(--p);
     text-align: right;
     text-transform: uppercase;
 }
@@ -143,9 +143,9 @@ button , label{
 }
 
 .Web-title{
+    color: var(--p);
     font-size: var(--t-p-s);
     font-family: var(--font-primary);
-    color: var(--p);
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -161,28 +161,156 @@ button , label{
 
 .Web-projectImage{
     width: 100%;
-    min-height: 60vh;
     margin: 2rem 0 0 0;
+    overflow: hidden;
+}
 
-    background-color:rgba(214, 213, 213,50%);
+.Web-projectImg{
+    width: 100%;
+    
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.Web-projectImage:hover .Web-projectImg{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+}
+
+.Web-project.is-active .Web-projectImg{
+    transform: scale(1.08);
+    filter: brightness(0.7);
+}
+
+.Web-content{
+    padding: var(--p-pd);
+    background-color: black;
+
+    color: var(--background-light);
+    font-family: var(--font-primary);
+    font-size: var(--t-text);
+
+    display: none;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 5rem;
+}
+.Web-content.is-visible{
+    display: flex;
+}
+
+.Web-info{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 12rem;
+}
+.Web-infoTitle{
+    width: 50%;
+
+    font-size: var(--t-h2);
+    text-transform: uppercase;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+}
+
+.Web-infoDescription{
+    width: 50%;
+
+    font-size: var(--t-p-s);
+}
+
+.Web-details{
+    font-weight: 600;
+    font-size: var(--t-p-s);
+    
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.Web-detailsDescription{
+    font-weight: normal;
+}
+.Web-images{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap:5rem;
+}
+
+@media(max-width:1024px) {
+
+.Web-info{
+    flex-flow: column nowrap;
+    gap: 5rem;
+}
+.Web-infoTitle{
+    width: 100%;
+}
+
+.Web-infoDescription{
+    width: 100%;
+}
+.Web-main{
+    overflow-x: auto;
+    overflow-y:hidden;
+    scroll-snap-type: x mandatory;
+}
+.Web-title{
+    width: 300%;
+
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr) ;
+
+    position: relative;
+}
 }
 
 /* Diseño responsive */
 @media(max-width:768px) {
-    .Web-header{
-        padding: 3.125rem 3.125rem 0 3.125rem;
-    }
+.Web-header{
+    padding: 3.125rem 3.125rem 0 3.125rem;
+}
+.Web-content{
+    gap: 3rem;
+}
+.Web-images{
+    gap:3rem;
+}
 
-    .Web-title{
-        display: flex;
-        flex-flow: column nowrap;
-        gap: 3rem;
-    }
+.Web-title{
+    gap: 2.2rem;
+}
+.Web-project{
+    scroll-snap-align: center;
+}
 }
 
 @media(max-width:480px) {
-    .Web-header{
-        padding: 1.5625rem 1.5625rem 0 1.5625rem;
-    }
+.Web-header{
+    padding: 1.5625rem 1.5625rem 0 1.5625rem;
+}
+.Web-content{
+    gap: 2rem;
+}
+.Web-images{
+    gap:2rem;
+}
+.Web-title{
+    gap: 1.2rem;
+}
+.Web-details{
+    flex-flow: column nowrap;
+    align-items: start;
+    gap:2rem;
+}
 }
 

@@ -42,7 +42,6 @@
     }
 }
 
-
 /* Botón */
 .Button{
     padding: 0.8rem 2.5rem;
@@ -222,8 +221,8 @@ button , label{
     width: 50%;
 
     font-size: var(--t-p-s);
-
 }
+
 .Branding-details{
     font-weight: 600;
     font-size: var(--t-p-s);
