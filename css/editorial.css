@@ -3,10 +3,13 @@
     font-size:100%;
 
  /* Colores */
+    /* Colores */
     --color-primary:#c3d5e3;
     --background-light:#EBE9E1;
     --background-dark:#222222;
     --p:#5A5A5A;
+    --color-overlay:rgba(34, 34, 34, 0.6);
+    --color-project:black;
 
     /* Tipografía Principal*/
     --font-primary: 'DM Sans', sans-serif;
@@ -183,7 +186,7 @@ button , label{
 
 .Editorial-content{
     padding: var(--p-pd);
-    background-color: black;
+    background-color: var(--color-project);
 
     color: var(--background-light);
     font-family: var(--font-primary);
@@ -255,10 +258,10 @@ button , label{
     gap: 3rem;
 }
 .Editorial-cinemaVideoDescription{
-    width: 40%;
+    width: 50%;
 }
 .Editorial-cinemaVideoGift {
-    width: 60%;
+    width: 50%;
 }
 .Editorial-cinemaPages {
     width: 100%;

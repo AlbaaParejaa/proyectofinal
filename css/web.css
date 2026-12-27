@@ -7,6 +7,8 @@
     --background-light:#EBE9E1;
     --background-dark:#222222;
     --p:#5A5A5A;
+    --color-overlay:rgba(34, 34, 34, 0.6);
+    --color-project:black;
 
     /* Tipografía Principal*/
     --font-primary: 'DM Sans', sans-serif;
@@ -185,7 +187,7 @@ button , label{
 
 .Web-content{
     padding: var(--p-pd);
-    background-color: black;
+    background-color: var(--color-project);
 
     color: var(--background-light);
     font-family: var(--font-primary);
@@ -248,7 +250,8 @@ button , label{
 
 /* Vídeo de Artemisa */
 .Web-imageSection {
-    width: 100%;
+    width: 50%;
+    margin: 0 auto;
 
     position: relative;
     overflow: hidden;
@@ -263,7 +266,7 @@ button , label{
 .Web-projectOverlay {
     width: 100%;
     height: 100%;
-    background-color: rgba(34, 34, 34, 0.6);
+    background-color:var(--color-overlay);
 
     position: absolute;
     top: 0;
