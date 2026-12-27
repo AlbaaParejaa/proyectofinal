@@ -245,14 +245,45 @@ button , label{
     justify-content: center;
     gap:5rem;
 }
-.Web-imageTitle{
-    margin-bottom: 3rem;
 
-    color: var(--background-light);
-    font-family: var(--font-primary);
-    font-size: var(--t-h3);
-    text-transform: uppercase;
+/* Vídeo de Artemisa */
+.Web-imageSection {
+    width: 100%;
+
+    position: relative;
+    overflow: hidden;
 }
+
+.Web-projectArtemisa {
+    width: 100%;
+    display: block;
+}
+
+/* Capa oscura */
+.Web-projectOverlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(34, 34, 34, 0.6);
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.Web-imageSection:hover .Web-projectOverlay{
+    opacity: 1;
+}
+.Web-imageSection:focus-within .Web-projectOverlay {
+    opacity: 1;
+}
+
 @media(max-width:1024px) {
 
 .Web-info{
