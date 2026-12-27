@@ -252,12 +252,59 @@ button , label{
     gap: 3rem;
 }
 .Produccion-pictureMenuPhoto{
-    width: 50%;
+    width: 35%;
 }
 .Produccion-pictureMenuIllustration{
+    width: 62%;
+}
+.Produccion-seatingComposition{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: end;
+    gap: 3rem;
+}
+.Produccion-pictureSeatingPhoto{
     width: 50%;
 }
+.Produccion-pictureSeatingDetail{
+    width: 50%;
+}
+.Produccion-seatingMinimal{
+    width: 100%;
+    font-size: var(--t-p-s);
 
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap:3rem;
+}
+
+.Produccion-pictureSeatingMinimal{
+    width: 50%;
+}
+.Produccion-seatingMinimalVideo{
+    width: 50%;
+}
+.Produccion-bodaDescription{
+    font-size: var(--t-p-s);
+}
+.Produccion-conesComposition{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: end;
+    gap: 3rem;
+}
+.Produccion-pictureConeDetail{
+    width: 50%;
+}
+.Produccion-pictureCone{
+    width: 50%;
+}
 
 /* Diseño responsive */
 @media(max-width:1024px) {
@@ -303,6 +350,18 @@ button , label{
 .Produccion-project{
     scroll-snap-align: center;
 }
+.Produccion-menuComposition{
+    gap: 2rem;
+}
+.Produccion-seatingComposition{
+    gap: 2rem;
+}
+.Produccion-seatingMinimal{
+    gap:2rem;
+}
+.Produccion-conesComposition{
+    gap: 2rem;
+}
 }
 
 @media(max-width:480px) {
@@ -322,5 +381,45 @@ button , label{
     flex-flow: column nowrap;
     align-items: start;
     gap:2rem;
+}
+.Produccion-menuComposition{
+    flex-flow: column nowrap;
+    align-items: start;
+}
+.Produccion-pictureMenuPhoto{
+    width: 100%;
+}
+.Produccion-pictureMenuIllustration{
+    width: 100%;
+}
+.Produccion-seatingComposition{
+    flex-flow: column nowrap;
+    align-items: start;
+}
+.Produccion-pictureSeatingPhoto{
+    width: 100%;
+}
+.Produccion-pictureSeatingDetail{
+    width: 100%;
+}
+.Produccion-seatingMinimal{
+    flex-flow: column nowrap;
+    align-items: start;
+}
+.Produccion-pictureSeatingMinimal{
+    width: 100%;
+}
+.Produccion-seatingMinimalVideo{
+    width: 100%;
+}
+.Produccion-conesComposition{
+    flex-flow: column nowrap;
+    align-items: start;
+}
+.Produccion-pictureConeDetail{
+    width: 100%;
+}
+.Produccion-pictureCone{
+    width: 100%;
 }
 }
