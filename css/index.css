@@ -371,6 +371,9 @@ button , label{
 .Home-about .Button {
     margin-left: auto;
 }
+.Home-description{
+    width: 100%;
+}
 }
 
 @media(max-width: 768px) {
@@ -393,6 +396,7 @@ button , label{
 .Home-imgPaper:hover {
     top: 2vh;
 }
+
 }
 @media(max-width: 655px) {
 .Home-imgPhoto {
@@ -424,12 +428,8 @@ button , label{
     gap:2rem;
 }
 .Home-title{
-    width: 75%;
+    width: 100%;
     line-height:1.2;
-}
-
-.Home-description{
-    width: 75%;
 }
 .Home-about{
     flex-flow: column nowrap;
