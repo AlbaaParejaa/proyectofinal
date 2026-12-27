@@ -34,7 +34,7 @@ El diseño y la planificación visual se realizaron en Figma, mientras que el de
 ![Diseño de la página editorial](docs/images/editorial-figma.webp)
 
 #### Moodboard
-[Consultar moodboard del proyecto](docs/images/moodboard-figma.webp)
+![Moodboard](docs/images/moodboard-figma.webp)
 
 La propuesta visual sigue una línea minimalista, contemporánea y editorial.
 
