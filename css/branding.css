@@ -244,15 +244,20 @@ button , label{
     gap:5rem;
 }
 .Branding-cdlBookmark{
+    width: 100%;
     font-size: var(--t-p-s);
 
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: end;
+    gap:2rem;
+}
+.Branding-pictureBookmark{
+    width: 50%;
 }
 .Branding-cdlBookmarkDescription{
-    width: 40%;
+    width: 50%;
 }
 
 /* Diseño responsive */
