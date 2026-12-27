@@ -27,6 +27,15 @@ El diseño y la planificación visual se realizaron en Figma, mientras que el de
 
 ## Diseño e identidad visual
 
+#### Página de inicio
+![Diseño de la página de inicio](docs/images/inicio-figma.webp)
+
+#### Diseño editorial
+![Diseño de la página editorial](docs/images/editorial-figma.webp)
+
+#### Moodboard
+[Consultar moodboard del proyecto](docs/images/moodboard-figma.webp)
+
 La propuesta visual sigue una línea minimalista, contemporánea y editorial.
 
 La identidad se construye a partir de una combinación de tonos neutros, contrastes oscuros y un azul claro como color de acento.
