@@ -243,6 +243,21 @@ button , label{
     justify-content: center;
     gap:5rem;
 }
+.Produccion-menuComposition{
+    width: 100%;
+
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: end;
+    gap: 3rem;
+}
+.Produccion-pictureMenuPhoto{
+    width: 50%;
+}
+.Produccion-pictureMenuIllustration{
+    width: 50%;
+}
+
 
 /* Diseño responsive */
 @media(max-width:1024px) {
